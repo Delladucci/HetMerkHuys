@@ -171,6 +171,18 @@ export const CATALOG = {
     "units": 1,
     "stock": 8
   },
+  "riviera-huntington-fauteuil": {
+    "name": "Huntington draaifauteuil Fabulous Flax",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 249
+      }
+    ],
+    "units": 1,
+    "stock": 1,
+    "pickupOnly": true
+  },
   "coco-maison-bodie-beeld": {
     "name": "Bodie beeld terracotta 36 cm",
     "tiers": [

@@ -40,7 +40,7 @@
   var SHIP_UNITS = {
     "bowie-groen": 0.2, "bowie-beige": 0.2, "bowie-taupe": 0.2, "cush-roze": 0.25,
     "klok-levy": 1, "klok-derby": 1, "tafelset-rupert": 1,
-    "by-boo-ming-vaas": 1, "by-boo-olit-bijzettafels": 1, "riviera-room48-poef": 1, "riviera-qbic-poef": 1, "coco-maison-bodie-beeld": 1, "coco-maison-todd-beeld": 1,
+    "by-boo-ming-vaas": 1, "by-boo-olit-bijzettafels": 1, "riviera-room48-poef": 1, "riviera-qbic-poef": 1, "riviera-huntington-fauteuil": 1, "coco-maison-bodie-beeld": 1, "coco-maison-todd-beeld": 1,
     "allibert-hortza-manden": 0.1667, "philips-crane-bureaulamp": 0.5,
     "simplehuman-pedaalemmer": 0.34, "wandrek-metaal": 0.34, "kuipstoelen-grijs-velvet": 1, "fauteuil-kansas-offwhite": 1, "coco-maison-carel-bijzettafel": 1, "groto-lounge-voetenbank": 1, "strington-salontafel-120": 1, "venture-night-stoelen": 1, "venture-mariette-stoelen": 1, "riviera-tavira-bijzettafel": 1, "gusta-plateau-groen": 0.5,
     "plaid-mohair-taupe": 0.25, "plaid-mohair-creme": 0.25, "plaid-mohair-oudroze": 0.25,
@@ -181,6 +181,15 @@
       images: ["images/riviera-qbic-poef-1.jpg", "images/riviera-qbic-poef-2.jpg", "images/riviera-qbic-poef-3.jpg", "images/riviera-qbic-poef-4.jpg", "images/riviera-qbic-poef-5.jpg", "images/riviera-qbic-poef-6.jpg", "images/riviera-qbic-poef-7.jpg"],
       desc: "Stijlvolle Qbic poef van Rivièra Maison in de warme kleur Truffle (taupe/bruin). De poef is bekleed met een zachte mohair-look stof in een strak gevlochten kubusdesign. Door het compacte formaat van 40 x 40 x 45 cm is hij ideaal als voetenbankje bij de bank of fauteuil, als extra zitplaats in de woonkamer of als sfeervol accent in de slaapkamer. Nieuw en ongebruikt, met label en in de originele doos. Het laatste beeld is een sfeerbeeld ter illustratie.",
       specs: [["Merk", "Rivièra Maison, Qbic"], ["Kleur", "Truffle (taupe/bruin)"], ["Afmeting", "40 x 40 x 45 cm"], ["Materiaal", "Mohair-look stof"], ["Staat", "Nieuw, met label, in originele doos"]]
+    },
+    {
+      id: "riviera-huntington-fauteuil", cat: "wonen", brand: "Rivièra Maison", pickupOnly: true,
+      name: "Huntington draaifauteuil Fabulous Flax", spec: "73 x 75,5 x 78,5 cm · draaibaar · losse hoes in linnenlook",
+      tiers: [{ q: 1, p: 249 }],
+      stock: 1, unit: "stuk", note: "", worth: 699, worthPrefix: "Winkelprijs",
+      images: ["images/riviera-huntington-1.jpg", "images/riviera-huntington-2.jpg", "images/riviera-huntington-3.jpg"],
+      desc: "De Huntington van Rivièra Maison: een comfortabele, draaibare fauteuil met ronde, royale vormen en een losse hoes in de natuurlijke kleur Fabulous Flax. De stof is een mengeling van katoen, viscose en linnen en voelt zacht en warm aan. Door de draaivoet pak je er moeiteloos je plek mee in de kamer. De hoes is afneembaar. Een echte Rivièra Maison-fauteuil voor een deel van de winkelprijs van € 699. Deze fauteuil is groot en zwaar (circa 25 kg), daarom verzenden we hem niet: je haalt hem op in Heel (Limburg), daar leggen we samen een moment vast.",
+      specs: [["Merk", "Rivièra Maison, Huntington (Loose Cover, Fabulous Flax)"], ["Kleur", "Natuurlijk beige (Fabulous Flax)"], ["Afmetingen", "73 breed x 75,5 diep x 78,5 hoog cm"], ["Zithoogte", "52,5 cm (zitting 52 x 52,5 cm)"], ["Armhoogte", "62 cm"], ["Materiaal", "Katoen, viscose en linnen; rubberhout en ijzer"], ["Draaibaar", "Ja"], ["Afneembare hoes", "Ja"], ["Gewicht", "Circa 25 kg"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
     },
     {
       id: "coco-maison-bodie-beeld", cat: "wonen", brand: "Coco Maison",
