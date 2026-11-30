@@ -66,6 +66,164 @@
 
   var PRODUCTS = [
     {
+      id: "riviera-huntington-fauteuil", cat: "wonen", brand: "Rivièra Maison", pickupOnly: true,
+      name: "Huntington draaifauteuil Fabulous Flax", spec: "73 x 75,5 x 78,5 cm · draaibaar · losse hoes in linnenlook",
+      tiers: [{ q: 1, p: 249 }],
+      stock: 1, unit: "stuk", note: "", worth: 699, worthPrefix: "Winkelprijs",
+      images: ["images/riviera-huntington-1.jpg", "images/riviera-huntington-2.jpg", "images/riviera-huntington-3.jpg"],
+      desc: "De Huntington van Rivièra Maison: een comfortabele, draaibare fauteuil met ronde, royale vormen en een losse hoes in de natuurlijke kleur Fabulous Flax. De stof is een mengeling van katoen, viscose en linnen en voelt zacht en warm aan. Door de draaivoet pak je er moeiteloos je plek mee in de kamer. De hoes is afneembaar. Een echte Rivièra Maison-fauteuil voor een deel van de winkelprijs van € 699. Deze fauteuil is groot en zwaar (circa 25 kg), daarom verzenden we hem niet: je haalt hem op in Heel (Limburg), daar leggen we samen een moment vast.",
+      specs: [["Merk", "Rivièra Maison, Huntington (Loose Cover, Fabulous Flax)"], ["Kleur", "Natuurlijk beige (Fabulous Flax)"], ["Afmetingen", "73 breed x 75,5 diep x 78,5 hoog cm"], ["Zithoogte", "52,5 cm (zitting 52 x 52,5 cm)"], ["Armhoogte", "62 cm"], ["Materiaal", "Katoen, viscose en linnen; rubberhout en ijzer"], ["Draaibaar", "Ja"], ["Afneembare hoes", "Ja"], ["Gewicht", "Circa 25 kg"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
+    },
+    {
+      id: "riviera-room48-poef", cat: "wonen", brand: "Rivièra Maison",
+      name: "Room 48 poef FabFlax 40x40", spec: "40 x 40 cm · vlaslook met eikenhout",
+      tiers: [{ q: 1, p: 49 }],
+      stock: 1, unit: "stuk", note: "", worth: 249, worthPrefix: "Winkelwaarde ca.",
+      images: ["images/riviera-room48-poef-1.jpg", "images/riviera-room48-poef-2.jpg", "images/riviera-room48-poef-3.jpg"],
+      desc: "Chique vierkante poef (hocker) in een geblokte vlas/linnen-look. De onderkant heeft een stoer detail van geleefd, gerecycled eikenhout met industriële handgrepen. Fijn als extra zitplek, voetenbank of decoratief item in de woon- of slaapkamer. Nieuw en nog ongeopend in de originele fabrieksverpakking.",
+      specs: [["Merk", "Rivièra Maison, Room 48 Stool"], ["Afmeting", "40 x 40 cm"], ["Materiaal", "Vlas/linnen-look met gerecycled eikenhout"], ["Staat", "Nieuw, ongeopend in originele verpakking"]]
+    },
+    {
+      id: "riviera-tavira-bijzettafel", cat: "wonen", brand: "Rivièra Maison", pickupOnly: true,
+      name: "Bijzettafel Tavira zand", spec: "Keramiek · gevlochten reliëf · 45 cm hoog",
+      tiers: [{ q: 1, p: 59 }, { q: 2, p: 99 }],
+      stock: 2, unit: "stuk", note: "2 voor € 99", worth: 149, worthPrefix: "Nieuwprijs",
+      images: ["images/riviera-tavira-1.jpg", "images/riviera-tavira-2.jpg", "images/riviera-tavira-3.jpg", "images/riviera-tavira-4.jpg", "images/riviera-tavira-5.jpg"],
+      desc: "Bijzettafel Tavira van Rivièra Maison in de kleur zand. Het geglazuurde keramiek heeft een fraai gevlochten reliëf en een zachte, afgeronde bovenkant. Ook handig als krukje of plantentafel, binnen of op een beschutte plek. Nieuw, in de originele doos. De fauteuil op het tweede beeld is niet inbegrepen. Deze tafel versturen we niet (keramiek is zwaar en breekbaar): je haalt hem zelf op in Heel (Limburg).",
+      specs: [["Merk", "Rivièra Maison, Tavira End Table (574270)"], ["Kleur", "Zand (Sand)"], ["Materiaal", "Geglazuurd keramiek"], ["Hoogte", "45 cm"], ["Doorsnede", "Ca. 37 cm"], ["Staat", "Nieuw, in originele doos"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
+    },
+    {
+      id: "by-boo-olit-bijzettafels", cat: "wonen", brand: "By-Boo",
+      name: "Olit bijzettafels, set van 2", spec: "Set van 2 · zwart staal met glazen blad",
+      tiers: [{ q: 1, p: 59 }],
+      stock: 1, unit: "set", note: "Set van 2", worth: 139, worthPrefix: "Nieuwprijs",
+      images: ["images/by-boo-olit-tafels-1.jpg", "images/by-boo-olit-tafels-2.jpg", "images/by-boo-olit-tafels-3.jpg", "images/by-boo-olit-tafels-4.jpg", "images/by-boo-olit-tafels-5.jpg", "images/by-boo-olit-tafels-6.jpg"],
+      desc: "Een minimalistische set van twee hoge bijzettafels uit de Olit-serie, ook mooi als plantenstandaard of decoratiezuil. Door het hoogteverschil schuif je ze deels onder elkaar of zet je ze los van elkaar. Showroommodel in nieuwstaat.",
+      specs: [["Merk", "By-Boo / FurniLux, Olit Small"], ["Tafelblad", "30 x 30 cm"], ["Hoogte", "ca. 73 en 77 cm"], ["Frame", "Gecoat zwart staal"], ["Blad", "Donker glas (rookglas/groen)"], ["Staat", "Showroommodel, in nieuwstaat"]]
+    },
+    {
+      id: "riviera-qbic-poef", cat: "wonen", brand: "Rivièra Maison",
+      name: "Qbic poef mohair Truffle", spec: "40 x 40 x 45 cm · mohair-look stof, truffle",
+      tiers: [{ q: 1, p: 44.99 }],
+      stock: 8, unit: "stuk", note: "Meer? Vraag korting", worth: 129, worthPrefix: "Winkelwaarde vanaf",
+      images: ["images/riviera-qbic-poef-1.jpg", "images/riviera-qbic-poef-2.jpg", "images/riviera-qbic-poef-3.jpg", "images/riviera-qbic-poef-4.jpg", "images/riviera-qbic-poef-5.jpg", "images/riviera-qbic-poef-6.jpg", "images/riviera-qbic-poef-7.jpg"],
+      desc: "Stijlvolle Qbic poef van Rivièra Maison in de warme kleur Truffle (taupe/bruin). De poef is bekleed met een zachte mohair-look stof in een strak gevlochten kubusdesign. Door het compacte formaat van 40 x 40 x 45 cm is hij ideaal als voetenbankje bij de bank of fauteuil, als extra zitplaats in de woonkamer of als sfeervol accent in de slaapkamer. Nieuw en ongebruikt, met label en in de originele doos. Het laatste beeld is een sfeerbeeld ter illustratie.",
+      specs: [["Merk", "Rivièra Maison, Qbic"], ["Kleur", "Truffle (taupe/bruin)"], ["Afmeting", "40 x 40 x 45 cm"], ["Materiaal", "Mohair-look stof"], ["Staat", "Nieuw, met label, in originele doos"]]
+    },
+    {
+      id: "coco-maison-bodie-beeld", cat: "wonen", brand: "Coco Maison",
+      name: "Bodie beeld terracotta 36 cm", spec: "36 cm hoog · terracotta · abstract beeld",
+      tiers: [{ q: 1, p: 39.99 }],
+      stock: 10, unit: "stuk", note: "", worth: 99, worthPrefix: "Winkelwaarde",
+      images: ["images/coco-maison-bodie-1.jpg", "images/coco-maison-bodie-2.jpg", "images/coco-maison-bodie-3.jpg", "images/coco-maison-bodie-4.jpg", "images/coco-maison-bodie-5.jpg", "images/coco-maison-bodie-6.jpg"],
+      desc: "Abstract beeld Bodie van Coco Maison in een warme terracotta-roze kleur. De zachte, ronde vormen van een zittende figuur maken er een mooi blikvanger van op de salontafel, een dressoir of een zuil. Nieuw, met het label van Coco Maison (artikelnummer 48301-TER). De salontafels en de zuil op de foto's zijn niet inbegrepen. Het beeld is van terracotta en dus breekbaar: we verpakken het extra stevig. Liever zeker van je zaak? Ophalen in Heel (Limburg) kan altijd.",
+      specs: [["Merk", "Coco Maison, Bodie figurine (48301-TER)"], ["Kleur", "Terracotta"], ["Hoogte", "36 cm"], ["Materiaal", "Terracotta"], ["Staat", "Nieuw, met label"], ["Let op", "Breekbaar, wordt extra stevig verpakt"]]
+    },
+    {
+      id: "coco-maison-todd-beeld", cat: "wonen", brand: "Coco Maison",
+      name: "Todd beeld bollen 46 cm", spec: "46 cm hoog · grijsblauw · sculptuur met bollen",
+      tiers: [{ q: 1, p: 29.99 }],
+      stock: 15, unit: "stuk", note: "", worth: 79, worthPrefix: "Winkelwaarde",
+      images: ["images/coco-maison-todd-1.jpg", "images/coco-maison-todd-2.jpg", "images/coco-maison-todd-3.jpg"],
+      desc: "Sculptuur Todd van Coco Maison: een flink beeld van 46 cm hoog, ovaal en vol ronde bollen in een mat grijsblauwe kleur, op een zwarte getrapte sokkel. Door de variatie in bolgroottes oogt het van dichtbij en van veraf bijzonder. Een echte blikvanger op een zuil, dressoir of salontafel. Nieuw, met het label van Coco Maison (artikelnummer 47867ANT). De zuil op de foto's is niet inbegrepen. Het beeld is breekbaar: we verpakken het extra stevig. Liever zeker van je zaak? Ophalen in Heel (Limburg) kan altijd.",
+      specs: [["Merk", "Coco Maison, Todd figurine (47867ANT)"], ["Kleur", "Grijsblauw, zwarte sokkel"], ["Hoogte", "46 cm"], ["Staat", "Nieuw, met label"], ["Let op", "Breekbaar, wordt extra stevig verpakt"]]
+    },
+    {
+      id: "klok-levy", cat: "wanddecoratie", brand: "Riverdale",
+      name: "Wandklok Levy", spec: "Ø 50 cm · goud met slangenprint",
+      tiers: [{ q: 1, p: 79.99 }],
+      stock: 1, unit: "stuk", note: "", worth: 155, worthPrefix: "Winkelwaarde",
+      images: ["images/riverdale-wandklok-levy.jpg", "images/riverdale-wandklok-levy-2.jpg"],
+      desc: "Warmgouden wandklok met een subtiele slangenprint en zwarte wijzers: een klein statement boven de bank of in de hal. Werkt op één AA-batterij.",
+      specs: [["Afmeting", "Ø 50 cm"], ["Staat", "Nieuw, originele verpakking"], ["Artikelnummer", "308670-20"]]
+    },
+    {
+      id: "klok-derby", cat: "wanddecoratie", brand: "Riverdale",
+      name: "Wandklok Derby", spec: "Ø 50 cm · zwart met Romeinse cijfers",
+      tiers: [{ q: 1, p: 79.99 }],
+      stock: 1, unit: "stuk", note: "",
+      images: ["images/riverdale-wandklok-derby.jpg"],
+      desc: "Chique zwarte klok met een wijzerplaat in marmerlook, Romeinse cijfers en een glazen voorkant die het uurwerk stofvrij houdt.",
+      specs: [["Afmeting", "Ø 50 cm"], ["Staat", "Nieuw, originele verpakking"]]
+    },
+    {
+      id: "fauteuil-kansas-offwhite", cat: "wonen", brand: "Venture Home", pickupOnly: true,
+      name: "Fauteuil Kansas off-white", spec: "Zwart metalen frame · off-white stof",
+      tiers: [{ q: 1, p: 159 }],
+      sale: [{ q: 1, p: 129 }],
+      stock: 1, unit: "stuk", note: "Alleen ophalen in Heel", worth: 360, worthPrefix: "Nieuwprijs vanaf",
+      images: ["images/fauteuil-kansas-4.jpg", "images/fauteuil-kansas-5.jpg", "images/fauteuil-kansas-6.jpg", "images/fauteuil-kansas-1.jpg", "images/fauteuil-kansas-2.jpg", "images/fauteuil-kansas-3.jpg"],
+      desc: "Strakke fauteuil van Venture Home, model Kansas, met een open zwart metalen frame en een zachte, gestoffeerde zitting en rugleuning in off-white. De achterkant van de rug heeft een lichte houten afwerking, dus hij staat net zo mooi midden in de kamer als tegen de muur. Nieuwstaat, zonder doos en met het label er nog aan. Deze fauteuil versturen we niet: je haalt hem zelf op in Heel (Limburg).",
+      specs: [["Merk", "Venture Home, Kansas"], ["Frame", "Zwart metaal"], ["Bekleding", "Off-white stof"], ["Breedte", "Ca. 70 cm"], ["Diepte", "Ca. 83 cm"], ["Staat", "Nieuwstaat, zonder doos, met label"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
+    },
+    {
+      id: "groto-lounge-voetenbank", cat: "wonen", brand: "Venture Home", pickupOnly: true,
+      name: "Loungefauteuil Grötö met voetenbank", spec: "Licht houten frame · beige stof · met voetenbank",
+      tiers: [{ q: 1, p: 149 }],
+      sale: [{ q: 1, p: 119 }],
+      stock: 1, unit: "stuk", note: "Alleen ophalen in Heel", worth: 320, worthPrefix: "Nieuwprijs stoel ca.",
+      images: ["images/venture-groto-lounge-1.jpg", "images/venture-groto-lounge-2.jpg", "images/venture-groto-lounge-3.jpg", "images/venture-groto-lounge-4.jpg"],
+      desc: "Rustgevende loungefauteuil Grötö van Venture Home met een licht houten frame in gebogen vorm en een zachte, beige gestoffeerde zit en rug. Met de bijbehorende voetenbank leg je je benen omhoog, en het losse kussen steunt je hoofd. Nieuw en ongebruikt, in de originele doos. De eerste foto is een productfoto, de andere foto's tonen de doos en de inhoud. Deze fauteuil versturen we niet: je haalt hem zelf op in Heel (Limburg).",
+      specs: [["Merk", "Venture Home, Grötö (61200-106)"], ["Frame", "Licht hout (multiplex), gebogen vorm"], ["Bekleding", "Beige stof, polyester"], ["Maat stoel", "Ca. 104 cm hoog x 80 cm diep x 63 cm breed"], ["Zithoogte", "Ca. 46 cm"], ["Inbegrepen", "Fauteuil, voetenbank en hoofdkussen"], ["Staat", "Nieuw, in originele doos"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
+    },
+    {
+      id: "venture-night-stoelen", cat: "wonen", brand: "Venture Home",
+      name: "Eetkamerstoel Night off-white", spec: "87 x 49 x 56 cm · kunstleer met zwarte poten", pickupOnly: true,
+      tiers: [{ q: 1, p: 39 }, { q: 2, p: 69 }],
+      sale: [{ q: 1, p: 35 }, { q: 2, p: 59 }],
+      stock: 2, unit: "stuk", note: "2 voor € 69", worth: 132, worthPrefix: "Nieuwprijs per stoel ca.",
+      images: ["images/venture-night-stoelen-1.jpg", "images/venture-night-stoelen-2.jpg", "images/venture-night-stoelen-3.jpg", "images/venture-night-stoelen-4.jpg"],
+      desc: "Eetkamerstoel Night van Venture Home met een ronde, gestoffeerde rug en zitting in off-white kunstleer, op slanke zwarte poten. Strak en tijdloos aan de eettafel of bij een bureau. Nieuw, met de labels er nog aan. We hebben er twee: per stoel of samen voor een lagere prijs. Deze stoelen versturen we niet: je haalt ze zelf op in Heel (Limburg).",
+      specs: [["Merk", "Venture Home, Night"], ["Bekleding", "Kunstleer (PU), off-white"], ["Poten", "Zwart metaal"], ["Afmeting", "Ca. 87 cm hoog x 49 cm breed x 56 cm diep"], ["Zithoogte", "Ca. 49 cm"], ["Staat", "Nieuw, met labels"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
+    },
+    {
+      id: "venture-mariette-stoelen", cat: "wonen", brand: "Venture Home",
+      name: "Eetkamerstoel Mariette whitewash", spec: "88 x 43 x 50 cm · massief rubberhout, whitewash", pickupOnly: true,
+      tiers: [{ q: 1, p: 45 }, { q: 2, p: 69 }],
+      sale: [{ q: 1, p: 35 }, { q: 2, p: 59 }],
+      stock: 2, unit: "stuk", note: "2 voor € 69", worth: 222.99, worthPrefix: "Nieuwprijs per set van 2 vanaf",
+      images: ["images/venture-mariette-stoelen-1.jpg", "images/venture-mariette-stoelen-2.jpg", "images/venture-mariette-stoelen-3.jpg", "images/venture-mariette-stoelen-4.jpg", "images/venture-mariette-stoelen-5.jpg"],
+      desc: "Eetkamerstoel Mariette van Venture Home in massief rubberhout met een lichte whitewash-afwerking, een zachte afgeronde zitting en een rug met gekruiste spijlen. Landelijk en toch strak, past bij een eettafel van hout of in een Scandinavische inrichting. Nieuw, met de labels er nog aan. De stoelen zijn al gemonteerd en er is geen doos meer bij. We hebben er twee: per stoel of samen voor een lagere prijs. Deze stoelen versturen we niet: je haalt ze zelf op in Heel (Limburg).",
+      specs: [["Merk", "Venture Home, Mariette"], ["Materiaal", "Massief rubberhout, whitewash"], ["Afmeting", "Ca. 88 cm hoog x 43 cm breed x 50 cm diep"], ["Zithoogte", "Ca. 45 cm"], ["Staat", "Nieuw, met labels, al gemonteerd, zonder doos"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
+    },
+    {
+      id: "kuipstoelen-grijs-velvet", cat: "wonen", brand: "Actona", pickupOnly: true,
+      name: "Kuipstoelen grijs velvet", spec: "Zithoogte 45 cm · zwart metalen onderstel",
+      tiers: [{ q: 1, p: 39 }, { q: 2, p: 69 }],
+      sale: [{ q: 1, p: 35 }, { q: 2, p: 59 }],
+      stock: 2, unit: "stuk", note: "Alleen ophalen in Heel",
+      images: ["images/kuipstoelen-grijs-3.jpg", "images/kuipstoelen-grijs-1.jpg", "images/kuipstoelen-grijs-2.jpg", "images/kuipstoelen-grijs-4.jpg", "images/kuipstoelen-grijs-5.jpg"],
+      desc: "Twee stoelen met een ronde, omsluitende kuipzitting in grijs velvet en een zwart metalen onderstel met kruisvormige verstevigingen. Prettig zittend aan de eettafel of werktafel, of als zitplek in de woonkamer. Gemaakt door Actona Company A/S. Nieuw en ongebruikt. Fluweel heeft een pool: waar je erover wrijft of veegt, lijkt de kleur even lichter of donkerder (zie de foto's). Dat zijn geen vlekken en het trekt weg door de stof glad te strijken. Deze stoelen versturen we niet: je haalt ze zelf op in Heel (Limburg).",
+      specs: [["Merk", "Actona Company A/S"], ["Bekleding", "Velvet, grijs (100% polyester)"], ["Onderstel", "Zwart metaal"], ["Zithoogte", "Ca. 45 cm"], ["Totale hoogte", "Ca. 79 cm"], ["Staat", "Nieuw en ongebruikt"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
+    },
+    {
+      id: "strington-salontafel-120", cat: "wonen", brand: "Actona",
+      name: "Salontafel Strington 120 cm zwart", spec: "120 x 60 x 40 cm · marmerlook blad, mat zwart metaal", pickupOnly: true,
+      tiers: [{ q: 1, p: 79 }],
+      stock: 1, unit: "stuk", note: "Alleen ophalen in Heel", worth: 179, worthPrefix: "Nieuwprijs ca.",
+      images: ["images/actona-strington-salontafel-product.jpg", "images/actona-strington-salontafel-1.jpg"],
+      desc: "Rechthoekige salontafel Strington van Actona met een tweedelig blad: een zwart marmerlook deel en een deel gerookt glas, op een mat zwart metalen onderstel met vierkante poten. Strak en robuust, past in een moderne woonkamer. Nieuw, in de originele doos. De eerste foto is een productfoto, de tweede foto toont de doos. Deze tafel versturen we niet: je haalt hem zelf op in Heel (Limburg).",
+      specs: [["Merk", "Actona, Strington (0000096002)"], ["Blad", "Tweedelig: zwart marmerlook (melamine) en gerookt glas"], ["Onderstel", "Mat zwart metaal"], ["Afmeting", "120 x 60 x 40 cm"], ["Staat", "Nieuw, in originele doos"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
+    },
+    {
+      id: "tafelset-rupert", cat: "wonen", brand: "PTMD",
+      name: "Salontafelset Rupert naturel", spec: "Set van 2 · gerecycled teakhout",
+      tiers: [{ q: 1, p: 79 }],
+      stock: 1, unit: "set", note: "Set van 2", worth: 215, worthPrefix: "Winkelwaarde ca.",
+      images: ["images/ptmd-rupert-naturel-2.jpg", "images/ptmd-rupert-naturel.jpg"],
+      desc: "Twee bijzettafels van gerecycled teakhout met zwarte pootjes en een warme houtlook. Schuif ze in elkaar of zet ze apart in de zithoek.",
+      specs: [["Afmeting", "Ø 53 x 50 x 51 cm"], ["Staat", "Nieuw, originele verpakking"]]
+    },
+    {
+      id: "wandrek-metaal", cat: "wonen", brand: "HetMerkhuys",
+      name: "Zwart wandrek met houten plank", spec: "60 x 17 x 17 cm · metaal met hout",
+      tiers: [{ q: 1, p: 59.99 }, { q: 2, p: 99 }],
+      stock: 3, unit: "stuk", note: "2 voor € 99",
+      images: ["images/matra-kripa-wandrek-2.jpg", "images/matra-kripa-wandrek-3.jpg", "images/matra-kripa-wandrek-5.jpg", "images/matra-kripa-wandrek-6.jpg"],
+      desc: "Zwart metalen wandrek met een houten plank, mooi voor planten, kaarsen en boeken. Per stuk te koop, of neem er twee voor een lagere prijs.",
+      specs: [["Afmeting", "60 x 17 x 17 cm"], ["Staat", "Nieuw"]]
+    },
+    {
       id: "gusta-plateau-groen", cat: "wonen", brand: "Gusta",
       name: "Serveer- en decoplateau met handvat groen", spec: "Metaal · 29,5 x 23 x 29 cm · salie/mintgroen",
       tiers: [{ q: 1, p: 8.99 }, { q: 2, p: 15.99 }],
@@ -111,105 +269,6 @@
       specs: [["Afmeting", "50 x 50 cm"], ["Staat", "Nieuw, met label"], ["Artikelnummer", "003072-21"]]
     },
     {
-      id: "klok-levy", cat: "wanddecoratie", brand: "Riverdale",
-      name: "Wandklok Levy", spec: "Ø 50 cm · goud met slangenprint",
-      tiers: [{ q: 1, p: 79.99 }],
-      stock: 1, unit: "stuk", note: "", worth: 155, worthPrefix: "Winkelwaarde",
-      images: ["images/riverdale-wandklok-levy.jpg", "images/riverdale-wandklok-levy-2.jpg"],
-      desc: "Warmgouden wandklok met een subtiele slangenprint en zwarte wijzers: een klein statement boven de bank of in de hal. Werkt op één AA-batterij.",
-      specs: [["Afmeting", "Ø 50 cm"], ["Staat", "Nieuw, originele verpakking"], ["Artikelnummer", "308670-20"]]
-    },
-    {
-      id: "klok-derby", cat: "wanddecoratie", brand: "Riverdale",
-      name: "Wandklok Derby", spec: "Ø 50 cm · zwart met Romeinse cijfers",
-      tiers: [{ q: 1, p: 79.99 }],
-      stock: 1, unit: "stuk", note: "",
-      images: ["images/riverdale-wandklok-derby.jpg"],
-      desc: "Chique zwarte klok met een wijzerplaat in marmerlook, Romeinse cijfers en een glazen voorkant die het uurwerk stofvrij houdt.",
-      specs: [["Afmeting", "Ø 50 cm"], ["Staat", "Nieuw, originele verpakking"]]
-    },
-    {
-      id: "tafelset-rupert", cat: "wonen", brand: "PTMD",
-      name: "Salontafelset Rupert naturel", spec: "Set van 2 · gerecycled teakhout",
-      tiers: [{ q: 1, p: 79 }],
-      stock: 1, unit: "set", note: "Set van 2", worth: 215, worthPrefix: "Winkelwaarde ca.",
-      images: ["images/ptmd-rupert-naturel-2.jpg", "images/ptmd-rupert-naturel.jpg"],
-      desc: "Twee bijzettafels van gerecycled teakhout met zwarte pootjes en een warme houtlook. Schuif ze in elkaar of zet ze apart in de zithoek.",
-      specs: [["Afmeting", "Ø 53 x 50 x 51 cm"], ["Staat", "Nieuw, originele verpakking"]]
-    },
-    {
-      id: "by-boo-ming-vaas", cat: "wonen", brand: "By-Boo",
-      name: "Ming vaas zwart (large)", spec: "Hoogte 40 cm · ruw keramiek",
-      tiers: [{ q: 1, p: 34.99 }],
-      stock: 0, unit: "stuk", note: "", worth: 59.95, worthPrefix: "Winkelwaarde",
-      images: ["images/by-boo-ming-vaas-1.jpg", "images/by-boo-ming-vaas-2.jpg", "images/by-boo-ming-vaas-3.jpg"],
-      desc: "Robuuste zwarte vaas van By-Boo, model Ming in de grootste uitvoering. Het keramiek heeft een stoere, ruwe structuur: mooi met een grote bos droogbloemen of een paar siertakken, en van zichzelf al een statement in de kamer.",
-      specs: [["Merk", "By-Boo, model Ming (Large)"], ["Hoogte", "40 cm"], ["Materiaal", "Keramiek met ruwe, steenachtige afwerking"], ["Staat", "Zo goed als nieuw, geen beschadigingen"]]
-    },
-    {
-      id: "by-boo-olit-bijzettafels", cat: "wonen", brand: "By-Boo",
-      name: "Olit bijzettafels, set van 2", spec: "Set van 2 · zwart staal met glazen blad",
-      tiers: [{ q: 1, p: 59 }],
-      stock: 1, unit: "set", note: "Set van 2", worth: 139, worthPrefix: "Nieuwprijs",
-      images: ["images/by-boo-olit-tafels-1.jpg", "images/by-boo-olit-tafels-2.jpg", "images/by-boo-olit-tafels-3.jpg", "images/by-boo-olit-tafels-4.jpg", "images/by-boo-olit-tafels-5.jpg", "images/by-boo-olit-tafels-6.jpg"],
-      desc: "Een minimalistische set van twee hoge bijzettafels uit de Olit-serie, ook mooi als plantenstandaard of decoratiezuil. Door het hoogteverschil schuif je ze deels onder elkaar of zet je ze los van elkaar. Showroommodel in nieuwstaat.",
-      specs: [["Merk", "By-Boo / FurniLux, Olit Small"], ["Tafelblad", "30 x 30 cm"], ["Hoogte", "ca. 73 en 77 cm"], ["Frame", "Gecoat zwart staal"], ["Blad", "Donker glas (rookglas/groen)"], ["Staat", "Showroommodel, in nieuwstaat"]]
-    },
-    {
-      id: "riviera-room48-poef", cat: "wonen", brand: "Rivièra Maison",
-      name: "Room 48 poef FabFlax 40x40", spec: "40 x 40 cm · vlaslook met eikenhout",
-      tiers: [{ q: 1, p: 49 }],
-      stock: 1, unit: "stuk", note: "", worth: 249, worthPrefix: "Winkelwaarde ca.",
-      images: ["images/riviera-room48-poef-1.jpg", "images/riviera-room48-poef-2.jpg", "images/riviera-room48-poef-3.jpg"],
-      desc: "Chique vierkante poef (hocker) in een geblokte vlas/linnen-look. De onderkant heeft een stoer detail van geleefd, gerecycled eikenhout met industriële handgrepen. Fijn als extra zitplek, voetenbank of decoratief item in de woon- of slaapkamer. Nieuw en nog ongeopend in de originele fabrieksverpakking.",
-      specs: [["Merk", "Rivièra Maison, Room 48 Stool"], ["Afmeting", "40 x 40 cm"], ["Materiaal", "Vlas/linnen-look met gerecycled eikenhout"], ["Staat", "Nieuw, ongeopend in originele verpakking"]]
-    },
-    {
-      id: "riviera-tavira-bijzettafel", cat: "wonen", brand: "Rivièra Maison", pickupOnly: true,
-      name: "Bijzettafel Tavira zand", spec: "Keramiek · gevlochten reliëf · 45 cm hoog",
-      tiers: [{ q: 1, p: 59 }, { q: 2, p: 99 }],
-      stock: 2, unit: "stuk", note: "2 voor € 99", worth: 149, worthPrefix: "Nieuwprijs",
-      images: ["images/riviera-tavira-1.jpg", "images/riviera-tavira-2.jpg", "images/riviera-tavira-3.jpg", "images/riviera-tavira-4.jpg", "images/riviera-tavira-5.jpg"],
-      desc: "Bijzettafel Tavira van Rivièra Maison in de kleur zand. Het geglazuurde keramiek heeft een fraai gevlochten reliëf en een zachte, afgeronde bovenkant. Ook handig als krukje of plantentafel, binnen of op een beschutte plek. Nieuw, in de originele doos. De fauteuil op het tweede beeld is niet inbegrepen. Deze tafel versturen we niet (keramiek is zwaar en breekbaar): je haalt hem zelf op in Heel (Limburg).",
-      specs: [["Merk", "Rivièra Maison, Tavira End Table (574270)"], ["Kleur", "Zand (Sand)"], ["Materiaal", "Geglazuurd keramiek"], ["Hoogte", "45 cm"], ["Doorsnede", "Ca. 37 cm"], ["Staat", "Nieuw, in originele doos"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
-    },
-    {
-      id: "riviera-qbic-poef", cat: "wonen", brand: "Rivièra Maison",
-      name: "Qbic poef mohair Truffle", spec: "40 x 40 x 45 cm · mohair-look stof, truffle",
-      tiers: [{ q: 1, p: 44.99 }],
-      stock: 8, unit: "stuk", note: "Meer? Vraag korting", worth: 129, worthPrefix: "Winkelwaarde vanaf",
-      images: ["images/riviera-qbic-poef-1.jpg", "images/riviera-qbic-poef-2.jpg", "images/riviera-qbic-poef-3.jpg", "images/riviera-qbic-poef-4.jpg", "images/riviera-qbic-poef-5.jpg", "images/riviera-qbic-poef-6.jpg", "images/riviera-qbic-poef-7.jpg"],
-      desc: "Stijlvolle Qbic poef van Rivièra Maison in de warme kleur Truffle (taupe/bruin). De poef is bekleed met een zachte mohair-look stof in een strak gevlochten kubusdesign. Door het compacte formaat van 40 x 40 x 45 cm is hij ideaal als voetenbankje bij de bank of fauteuil, als extra zitplaats in de woonkamer of als sfeervol accent in de slaapkamer. Nieuw en ongebruikt, met label en in de originele doos. Het laatste beeld is een sfeerbeeld ter illustratie.",
-      specs: [["Merk", "Rivièra Maison, Qbic"], ["Kleur", "Truffle (taupe/bruin)"], ["Afmeting", "40 x 40 x 45 cm"], ["Materiaal", "Mohair-look stof"], ["Staat", "Nieuw, met label, in originele doos"]]
-    },
-    {
-      id: "riviera-huntington-fauteuil", cat: "wonen", brand: "Rivièra Maison", pickupOnly: true,
-      name: "Huntington draaifauteuil Fabulous Flax", spec: "73 x 75,5 x 78,5 cm · draaibaar · losse hoes in linnenlook",
-      tiers: [{ q: 1, p: 249 }],
-      stock: 1, unit: "stuk", note: "", worth: 699, worthPrefix: "Winkelprijs",
-      images: ["images/riviera-huntington-1.jpg", "images/riviera-huntington-2.jpg", "images/riviera-huntington-3.jpg"],
-      desc: "De Huntington van Rivièra Maison: een comfortabele, draaibare fauteuil met ronde, royale vormen en een losse hoes in de natuurlijke kleur Fabulous Flax. De stof is een mengeling van katoen, viscose en linnen en voelt zacht en warm aan. Door de draaivoet pak je er moeiteloos je plek mee in de kamer. De hoes is afneembaar. Een echte Rivièra Maison-fauteuil voor een deel van de winkelprijs van € 699. Deze fauteuil is groot en zwaar (circa 25 kg), daarom verzenden we hem niet: je haalt hem op in Heel (Limburg), daar leggen we samen een moment vast.",
-      specs: [["Merk", "Rivièra Maison, Huntington (Loose Cover, Fabulous Flax)"], ["Kleur", "Natuurlijk beige (Fabulous Flax)"], ["Afmetingen", "73 breed x 75,5 diep x 78,5 hoog cm"], ["Zithoogte", "52,5 cm (zitting 52 x 52,5 cm)"], ["Armhoogte", "62 cm"], ["Materiaal", "Katoen, viscose en linnen; rubberhout en ijzer"], ["Draaibaar", "Ja"], ["Afneembare hoes", "Ja"], ["Gewicht", "Circa 25 kg"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
-    },
-    {
-      id: "coco-maison-bodie-beeld", cat: "wonen", brand: "Coco Maison",
-      name: "Bodie beeld terracotta 36 cm", spec: "36 cm hoog · terracotta · abstract beeld",
-      tiers: [{ q: 1, p: 39.99 }],
-      stock: 10, unit: "stuk", note: "", worth: 99, worthPrefix: "Winkelwaarde",
-      images: ["images/coco-maison-bodie-1.jpg", "images/coco-maison-bodie-2.jpg", "images/coco-maison-bodie-3.jpg", "images/coco-maison-bodie-4.jpg", "images/coco-maison-bodie-5.jpg", "images/coco-maison-bodie-6.jpg"],
-      desc: "Abstract beeld Bodie van Coco Maison in een warme terracotta-roze kleur. De zachte, ronde vormen van een zittende figuur maken er een mooi blikvanger van op de salontafel, een dressoir of een zuil. Nieuw, met het label van Coco Maison (artikelnummer 48301-TER). De salontafels en de zuil op de foto's zijn niet inbegrepen. Het beeld is van terracotta en dus breekbaar: we verpakken het extra stevig. Liever zeker van je zaak? Ophalen in Heel (Limburg) kan altijd.",
-      specs: [["Merk", "Coco Maison, Bodie figurine (48301-TER)"], ["Kleur", "Terracotta"], ["Hoogte", "36 cm"], ["Materiaal", "Terracotta"], ["Staat", "Nieuw, met label"], ["Let op", "Breekbaar, wordt extra stevig verpakt"]]
-    },
-    {
-      id: "coco-maison-todd-beeld", cat: "wonen", brand: "Coco Maison",
-      name: "Todd beeld bollen 46 cm", spec: "46 cm hoog · grijsblauw · sculptuur met bollen",
-      tiers: [{ q: 1, p: 29.99 }],
-      stock: 15, unit: "stuk", note: "", worth: 79, worthPrefix: "Winkelwaarde",
-      images: ["images/coco-maison-todd-1.jpg", "images/coco-maison-todd-2.jpg", "images/coco-maison-todd-3.jpg"],
-      desc: "Sculptuur Todd van Coco Maison: een flink beeld van 46 cm hoog, ovaal en vol ronde bollen in een mat grijsblauwe kleur, op een zwarte getrapte sokkel. Door de variatie in bolgroottes oogt het van dichtbij en van veraf bijzonder. Een echte blikvanger op een zuil, dressoir of salontafel. Nieuw, met het label van Coco Maison (artikelnummer 47867ANT). De zuil op de foto's is niet inbegrepen. Het beeld is breekbaar: we verpakken het extra stevig. Liever zeker van je zaak? Ophalen in Heel (Limburg) kan altijd.",
-      specs: [["Merk", "Coco Maison, Todd figurine (47867ANT)"], ["Kleur", "Grijsblauw, zwarte sokkel"], ["Hoogte", "46 cm"], ["Staat", "Nieuw, met label"], ["Let op", "Breekbaar, wordt extra stevig verpakt"]]
-    },
-    {
       id: "allibert-hortza-manden", cat: "wonen", brand: "Allibert",
       name: "Hortza opbergmanden goud, set van 2", spec: "Set van 2 · nestbaar, metallic goud",
       tiers: [{ q: 1, p: 8.99 }],
@@ -217,92 +276,6 @@
       images: ["images/allibert-hortza-manden-1.jpg", "images/allibert-hortza-manden-2.jpg", "images/allibert-hortza-manden-3.jpg", "images/allibert-hortza-manden-4.jpg", "images/allibert-hortza-manden-5.jpg"],
       desc: "Twee manden met een goudkleurige, geweven metallic buitenkant en een stevige zwarte binnenvoering. Handig voor handdoeken of verzorgingsproducten in de badkamer, in de slaapkamer of inloopkast, of gewoon als eyecatcher in de woonkamer. De manden passen in elkaar.",
       specs: [["Merk", "Allibert Bath & Design, model Hortza"], ["Grote mand", "Ø 15,5 cm, hoogte 14 cm"], ["Kleine mand", "Ø 12,5 cm, hoogte 12 cm"], ["Staat", "Nieuw, met originele kaartjes"]]
-    },
-    {
-      id: "philips-crane-bureaulamp", cat: "wonen", brand: "Philips",
-      name: "EyeCare Crane LED-bureaulamp zwart", spec: "Dimbaar · met USB-poort",
-      tiers: [{ q: 1, p: 39.99 }, { q: 2, p: 69.99 }],
-      stock: 0, unit: "stuk", note: "", worth: 79, worthPrefix: "Nieuwprijs vanaf",
-      images: ["images/philips-crane-bureaulamp-1.jpg", "images/philips-crane-bureaulamp-2.jpg", "images/philips-crane-bureaulamp-3.jpg", "images/philips-crane-bureaulamp-4.jpg", "images/philips-crane-bureaulamp-5.jpg"],
-      desc: "Bureaulamp met Honeycomb-lens die het licht gelijkmatig verdeelt en schittering voorkomt, speciaal tegen vermoeide ogen. Met schuifdimmer (touch-bediening op de voet) en een ingebouwde USB-poort om je telefoon of tablet op te laden. Gloednieuw in de originele doos.",
-      specs: [["Merk", "Philips, EyeCare Crane"], ["Type", "71665/30/16"], ["Kleur", "Zwart"], ["Staat", "Nieuw, in originele doos"]]
-    },
-    {
-      id: "kuipstoelen-grijs-velvet", cat: "wonen", brand: "Actona", pickupOnly: true,
-      name: "Kuipstoelen grijs velvet", spec: "Zithoogte 45 cm · zwart metalen onderstel",
-      tiers: [{ q: 1, p: 39 }, { q: 2, p: 69 }],
-      sale: [{ q: 1, p: 35 }, { q: 2, p: 59 }],
-      stock: 2, unit: "stuk", note: "Alleen ophalen in Heel",
-      images: ["images/kuipstoelen-grijs-3.jpg", "images/kuipstoelen-grijs-1.jpg", "images/kuipstoelen-grijs-2.jpg", "images/kuipstoelen-grijs-4.jpg", "images/kuipstoelen-grijs-5.jpg"],
-      desc: "Twee stoelen met een ronde, omsluitende kuipzitting in grijs velvet en een zwart metalen onderstel met kruisvormige verstevigingen. Prettig zittend aan de eettafel of werktafel, of als zitplek in de woonkamer. Gemaakt door Actona Company A/S. Nieuw en ongebruikt. Fluweel heeft een pool: waar je erover wrijft of veegt, lijkt de kleur even lichter of donkerder (zie de foto's). Dat zijn geen vlekken en het trekt weg door de stof glad te strijken. Deze stoelen versturen we niet: je haalt ze zelf op in Heel (Limburg).",
-      specs: [["Merk", "Actona Company A/S"], ["Bekleding", "Velvet, grijs (100% polyester)"], ["Onderstel", "Zwart metaal"], ["Zithoogte", "Ca. 45 cm"], ["Totale hoogte", "Ca. 79 cm"], ["Staat", "Nieuw en ongebruikt"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
-    },
-    {
-      id: "fauteuil-kansas-offwhite", cat: "wonen", brand: "Venture Home", pickupOnly: true,
-      name: "Fauteuil Kansas off-white", spec: "Zwart metalen frame · off-white stof",
-      tiers: [{ q: 1, p: 159 }],
-      sale: [{ q: 1, p: 129 }],
-      stock: 1, unit: "stuk", note: "Alleen ophalen in Heel", worth: 360, worthPrefix: "Nieuwprijs vanaf",
-      images: ["images/fauteuil-kansas-4.jpg", "images/fauteuil-kansas-5.jpg", "images/fauteuil-kansas-6.jpg", "images/fauteuil-kansas-1.jpg", "images/fauteuil-kansas-2.jpg", "images/fauteuil-kansas-3.jpg"],
-      desc: "Strakke fauteuil van Venture Home, model Kansas, met een open zwart metalen frame en een zachte, gestoffeerde zitting en rugleuning in off-white. De achterkant van de rug heeft een lichte houten afwerking, dus hij staat net zo mooi midden in de kamer als tegen de muur. Nieuwstaat, zonder doos en met het label er nog aan. Deze fauteuil versturen we niet: je haalt hem zelf op in Heel (Limburg).",
-      specs: [["Merk", "Venture Home, Kansas"], ["Frame", "Zwart metaal"], ["Bekleding", "Off-white stof"], ["Breedte", "Ca. 70 cm"], ["Diepte", "Ca. 83 cm"], ["Staat", "Nieuwstaat, zonder doos, met label"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
-    },
-    {
-      id: "coco-maison-carel-bijzettafel", cat: "wonen", brand: "Coco Maison",
-      name: "Bijzettafel Carel zwart", spec: "Ca. Ø 40 x 55 cm · zwart blad, zwart metalen onderstel",
-      tiers: [{ q: 1, p: 49 }, { q: 2, p: 79 }],
-      stock: 0, unit: "stuk", note: "2 voor € 79", worth: 149, worthPrefix: "Nieuwprijs ca.",
-      images: ["images/coco-maison-carel-1.jpg", "images/coco-maison-carel-2.jpg"],
-      desc: "Ronde bijzettafel Carel van Coco Maison met een zwart blad en een zwart metalen onderstel op drie hoekige poten. Compact en stevig, handig naast de bank of de fauteuil voor een drankje, de afstandsbediening of een plant. Nieuw, in de originele doos.",
-      specs: [["Merk", "Coco Maison, Carel (48485KOP)"], ["Blad", "Zwart"], ["Onderstel", "Zwart metaal, drie poten"], ["Afmeting", "Ca. Ø 40 x 55 cm"], ["Staat", "Nieuw, in originele doos"]]
-    },
-    {
-      id: "groto-lounge-voetenbank", cat: "wonen", brand: "Venture Home", pickupOnly: true,
-      name: "Loungefauteuil Grötö met voetenbank", spec: "Licht houten frame · beige stof · met voetenbank",
-      tiers: [{ q: 1, p: 149 }],
-      sale: [{ q: 1, p: 119 }],
-      stock: 1, unit: "stuk", note: "Alleen ophalen in Heel", worth: 320, worthPrefix: "Nieuwprijs stoel ca.",
-      images: ["images/venture-groto-lounge-1.jpg", "images/venture-groto-lounge-2.jpg", "images/venture-groto-lounge-3.jpg", "images/venture-groto-lounge-4.jpg"],
-      desc: "Rustgevende loungefauteuil Grötö van Venture Home met een licht houten frame in gebogen vorm en een zachte, beige gestoffeerde zit en rug. Met de bijbehorende voetenbank leg je je benen omhoog, en het losse kussen steunt je hoofd. Nieuw en ongebruikt, in de originele doos. De eerste foto is een productfoto, de andere foto's tonen de doos en de inhoud. Deze fauteuil versturen we niet: je haalt hem zelf op in Heel (Limburg).",
-      specs: [["Merk", "Venture Home, Grötö (61200-106)"], ["Frame", "Licht hout (multiplex), gebogen vorm"], ["Bekleding", "Beige stof, polyester"], ["Maat stoel", "Ca. 104 cm hoog x 80 cm diep x 63 cm breed"], ["Zithoogte", "Ca. 46 cm"], ["Inbegrepen", "Fauteuil, voetenbank en hoofdkussen"], ["Staat", "Nieuw, in originele doos"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
-    },
-    {
-      id: "venture-night-stoelen", cat: "wonen", brand: "Venture Home",
-      name: "Eetkamerstoel Night off-white", spec: "87 x 49 x 56 cm · kunstleer met zwarte poten", pickupOnly: true,
-      tiers: [{ q: 1, p: 39 }, { q: 2, p: 69 }],
-      sale: [{ q: 1, p: 35 }, { q: 2, p: 59 }],
-      stock: 2, unit: "stuk", note: "2 voor € 69", worth: 132, worthPrefix: "Nieuwprijs per stoel ca.",
-      images: ["images/venture-night-stoelen-1.jpg", "images/venture-night-stoelen-2.jpg", "images/venture-night-stoelen-3.jpg", "images/venture-night-stoelen-4.jpg"],
-      desc: "Eetkamerstoel Night van Venture Home met een ronde, gestoffeerde rug en zitting in off-white kunstleer, op slanke zwarte poten. Strak en tijdloos aan de eettafel of bij een bureau. Nieuw, met de labels er nog aan. We hebben er twee: per stoel of samen voor een lagere prijs. Deze stoelen versturen we niet: je haalt ze zelf op in Heel (Limburg).",
-      specs: [["Merk", "Venture Home, Night"], ["Bekleding", "Kunstleer (PU), off-white"], ["Poten", "Zwart metaal"], ["Afmeting", "Ca. 87 cm hoog x 49 cm breed x 56 cm diep"], ["Zithoogte", "Ca. 49 cm"], ["Staat", "Nieuw, met labels"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
-    },
-    {
-      id: "venture-mariette-stoelen", cat: "wonen", brand: "Venture Home",
-      name: "Eetkamerstoel Mariette whitewash", spec: "88 x 43 x 50 cm · massief rubberhout, whitewash", pickupOnly: true,
-      tiers: [{ q: 1, p: 45 }, { q: 2, p: 69 }],
-      sale: [{ q: 1, p: 35 }, { q: 2, p: 59 }],
-      stock: 2, unit: "stuk", note: "2 voor € 69", worth: 222.99, worthPrefix: "Nieuwprijs per set van 2 vanaf",
-      images: ["images/venture-mariette-stoelen-1.jpg", "images/venture-mariette-stoelen-2.jpg", "images/venture-mariette-stoelen-3.jpg", "images/venture-mariette-stoelen-4.jpg", "images/venture-mariette-stoelen-5.jpg"],
-      desc: "Eetkamerstoel Mariette van Venture Home in massief rubberhout met een lichte whitewash-afwerking, een zachte afgeronde zitting en een rug met gekruiste spijlen. Landelijk en toch strak, past bij een eettafel van hout of in een Scandinavische inrichting. Nieuw, met de labels er nog aan. De stoelen zijn al gemonteerd en er is geen doos meer bij. We hebben er twee: per stoel of samen voor een lagere prijs. Deze stoelen versturen we niet: je haalt ze zelf op in Heel (Limburg).",
-      specs: [["Merk", "Venture Home, Mariette"], ["Materiaal", "Massief rubberhout, whitewash"], ["Afmeting", "Ca. 88 cm hoog x 43 cm breed x 50 cm diep"], ["Zithoogte", "Ca. 45 cm"], ["Staat", "Nieuw, met labels, al gemonteerd, zonder doos"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
-    },
-    {
-      id: "strington-salontafel-120", cat: "wonen", brand: "Actona",
-      name: "Salontafel Strington 120 cm zwart", spec: "120 x 60 x 40 cm · marmerlook blad, mat zwart metaal", pickupOnly: true,
-      tiers: [{ q: 1, p: 79 }],
-      stock: 1, unit: "stuk", note: "Alleen ophalen in Heel", worth: 179, worthPrefix: "Nieuwprijs ca.",
-      images: ["images/actona-strington-salontafel-product.jpg", "images/actona-strington-salontafel-1.jpg"],
-      desc: "Rechthoekige salontafel Strington van Actona met een tweedelig blad: een zwart marmerlook deel en een deel gerookt glas, op een mat zwart metalen onderstel met vierkante poten. Strak en robuust, past in een moderne woonkamer. Nieuw, in de originele doos. De eerste foto is een productfoto, de tweede foto toont de doos. Deze tafel versturen we niet: je haalt hem zelf op in Heel (Limburg).",
-      specs: [["Merk", "Actona, Strington (0000096002)"], ["Blad", "Tweedelig: zwart marmerlook (melamine) en gerookt glas"], ["Onderstel", "Mat zwart metaal"], ["Afmeting", "120 x 60 x 40 cm"], ["Staat", "Nieuw, in originele doos"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
-    },
-    {
-      id: "wandrek-metaal", cat: "wonen", brand: "HetMerkhuys",
-      name: "Zwart wandrek met houten plank", spec: "60 x 17 x 17 cm · metaal met hout",
-      tiers: [{ q: 1, p: 59.99 }, { q: 2, p: 99 }],
-      stock: 3, unit: "stuk", note: "2 voor € 99",
-      images: ["images/matra-kripa-wandrek-2.jpg", "images/matra-kripa-wandrek-3.jpg", "images/matra-kripa-wandrek-5.jpg", "images/matra-kripa-wandrek-6.jpg"],
-      desc: "Zwart metalen wandrek met een houten plank, mooi voor planten, kaarsen en boeken. Per stuk te koop, of neem er twee voor een lagere prijs.",
-      specs: [["Afmeting", "60 x 17 x 17 cm"], ["Staat", "Nieuw"]]
     },
     {
       id: "plaid-mohair-taupe", cat: "plaids", group: "plaid", brand: "Soft Blanket",
@@ -366,6 +339,33 @@
       images: ["images/simplehuman-pedaalemmer-2.jpg", "images/simplehuman-pedaalemmer-1.jpg", "images/simplehuman-pedaalemmer-3.jpg", "images/simplehuman-pedaalemmer-4.jpg", "images/simplehuman-pedaalemmer-5.jpg"],
       desc: "Compacte pedaalemmer van simplehuman in een stijlvolle taupe/grijze kleur, perfect voor toilet of badkamer. Met een ijzersterk metalen pedaal voor jarenlang soepel gebruik en een uitneembare binnenemmer om makkelijk schoon te maken en zakken te wisselen. Het halfronde design past in kleine hoekjes. Splinternieuw, met originele labels en beschermende verpakking. Alle 5 in één keer? Stuur ons een bericht voor de prijs.",
       specs: [["Merk", "simplehuman, Compact Plastic Step Can"], ["Inhoud", "6 liter"], ["Kleur", "Taupe/grijs"], ["Staat", "Nieuw, met labels en verpakking"]]
+    },
+    {
+      id: "by-boo-ming-vaas", cat: "wonen", brand: "By-Boo",
+      name: "Ming vaas zwart (large)", spec: "Hoogte 40 cm · ruw keramiek",
+      tiers: [{ q: 1, p: 34.99 }],
+      stock: 0, unit: "stuk", note: "", worth: 59.95, worthPrefix: "Winkelwaarde",
+      images: ["images/by-boo-ming-vaas-1.jpg", "images/by-boo-ming-vaas-2.jpg", "images/by-boo-ming-vaas-3.jpg"],
+      desc: "Robuuste zwarte vaas van By-Boo, model Ming in de grootste uitvoering. Het keramiek heeft een stoere, ruwe structuur: mooi met een grote bos droogbloemen of een paar siertakken, en van zichzelf al een statement in de kamer.",
+      specs: [["Merk", "By-Boo, model Ming (Large)"], ["Hoogte", "40 cm"], ["Materiaal", "Keramiek met ruwe, steenachtige afwerking"], ["Staat", "Zo goed als nieuw, geen beschadigingen"]]
+    },
+    {
+      id: "philips-crane-bureaulamp", cat: "wonen", brand: "Philips",
+      name: "EyeCare Crane LED-bureaulamp zwart", spec: "Dimbaar · met USB-poort",
+      tiers: [{ q: 1, p: 39.99 }, { q: 2, p: 69.99 }],
+      stock: 0, unit: "stuk", note: "", worth: 79, worthPrefix: "Nieuwprijs vanaf",
+      images: ["images/philips-crane-bureaulamp-1.jpg", "images/philips-crane-bureaulamp-2.jpg", "images/philips-crane-bureaulamp-3.jpg", "images/philips-crane-bureaulamp-4.jpg", "images/philips-crane-bureaulamp-5.jpg"],
+      desc: "Bureaulamp met Honeycomb-lens die het licht gelijkmatig verdeelt en schittering voorkomt, speciaal tegen vermoeide ogen. Met schuifdimmer (touch-bediening op de voet) en een ingebouwde USB-poort om je telefoon of tablet op te laden. Gloednieuw in de originele doos.",
+      specs: [["Merk", "Philips, EyeCare Crane"], ["Type", "71665/30/16"], ["Kleur", "Zwart"], ["Staat", "Nieuw, in originele doos"]]
+    },
+    {
+      id: "coco-maison-carel-bijzettafel", cat: "wonen", brand: "Coco Maison",
+      name: "Bijzettafel Carel zwart", spec: "Ca. Ø 40 x 55 cm · zwart blad, zwart metalen onderstel",
+      tiers: [{ q: 1, p: 49 }, { q: 2, p: 79 }],
+      stock: 0, unit: "stuk", note: "2 voor € 79", worth: 149, worthPrefix: "Nieuwprijs ca.",
+      images: ["images/coco-maison-carel-1.jpg", "images/coco-maison-carel-2.jpg"],
+      desc: "Ronde bijzettafel Carel van Coco Maison met een zwart blad en een zwart metalen onderstel op drie hoekige poten. Compact en stevig, handig naast de bank of de fauteuil voor een drankje, de afstandsbediening of een plant. Nieuw, in de originele doos.",
+      specs: [["Merk", "Coco Maison, Carel (48485KOP)"], ["Blad", "Zwart"], ["Onderstel", "Zwart metaal, drie poten"], ["Afmeting", "Ca. Ø 40 x 55 cm"], ["Staat", "Nieuw, in originele doos"]]
     }
   ];
 
@@ -616,13 +616,58 @@
     }).join("");
   }
 
+  /* ---- Uitgelicht deze week: elke maandag (Nederlandse tijd) twee andere artikelen ----
+     Per week een duo: één opvallend artikel en één om makkelijk mee te beginnen.
+     Is een artikel uitverkocht, dan wordt het vervangen door het volgende beschikbare. */
+  var FEATURED_START = [2026, 11, 30]; // maandag waarop duo 1 begint (jaar, maand, dag)
+  var FEATURED_WEEKS = [
+    ["riviera-huntington-fauteuil", "coco-maison-todd-beeld"],
+    ["riviera-room48-poef", "coco-maison-bodie-beeld"],
+    ["fauteuil-kansas-offwhite", "riviera-qbic-poef"],
+    ["groto-lounge-voetenbank", "bowie-groen"],
+    ["riviera-tavira-bijzettafel", "allibert-hortza-manden"],
+    ["by-boo-olit-bijzettafels", "plaid-mohair-taupe"],
+    ["klok-levy", "cush-roze"]
+  ];
+
+  function featuredProducts() {
+    var week = 0;
+    try {
+      var d = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Amsterdam", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date()).split("-");
+      var today = Math.floor(Date.UTC(+d[0], +d[1] - 1, +d[2]) / 86400000);
+      var start = Math.floor(Date.UTC(FEATURED_START[0], FEATURED_START[1] - 1, FEATURED_START[2]) / 86400000);
+      week = Math.max(0, Math.floor((today - start) / 7));
+    } catch (e) { week = 0; }
+    var ids = FEATURED_WEEKS[week % FEATURED_WEEKS.length].slice();
+    var picked = [];
+    ids.forEach(function (id) { if (byId[id] && byId[id].stock > 0 && picked.indexOf(id) === -1) picked.push(id); });
+    // Vervanger nodig? Pak het eerstvolgende artikel met voorraad uit de overige duo's.
+    FEATURED_WEEKS.forEach(function (pair) {
+      pair.forEach(function (id) {
+        if (picked.length < 2 && byId[id] && byId[id].stock > 0 && picked.indexOf(id) === -1) picked.push(id);
+      });
+    });
+    return picked.map(function (id) { return byId[id]; });
+  }
+
   function renderGrid() {
-    var list = PRODUCTS.filter(matches);
+    var showFeatured = state.cat === "alles" && !state.q.trim();
+    var featured = showFeatured ? featuredProducts() : [];
+    var featBox = $("featured");
+    if (featBox) {
+      featBox.hidden = featured.length === 0;
+      $("featured-grid").innerHTML = featured.map(tileHtml).join("");
+    }
+    var featuredIds = featured.map(function (p) { return p.id; });
+    var all = PRODUCTS.filter(matches);
+    var list = all.filter(function (p) { return featuredIds.indexOf(p.id) === -1; });
+    // Uitverkocht altijd onderaan; de rest blijft in de volgorde van de lijst.
+    list = list.filter(function (p) { return p.stock > 0; }).concat(list.filter(function (p) { return p.stock <= 0; }));
     $("grid").innerHTML = list.map(tileHtml).join("");
-    $("no-results").hidden = list.length > 0;
-    var pieces = list.reduce(function (s, p) { return s + p.stock; }, 0);
-    $("shown-label").textContent = list.length === 0 ? "" :
-      list.length + (list.length === 1 ? " artikel" : " artikelen") + " · " + pieces + " stuks op voorraad";
+    $("no-results").hidden = all.length > 0;
+    var pieces = all.reduce(function (s, p) { return s + p.stock; }, 0);
+    $("shown-label").textContent = all.length === 0 ? "" :
+      all.length + (all.length === 1 ? " artikel" : " artikelen") + " · " + pieces + " stuks op voorraad";
   }
 
   function renderStats() {

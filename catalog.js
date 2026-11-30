@@ -3,6 +3,263 @@ export const SHIP = {"price":7.45,"freeFrom":75};
 export const GROUPS = {"plaid":{"label":"plaids","tiers":[{"q":2,"off":1},{"q":4,"off":1.75}]}};
 export const SALE = {"label":"Black Friday","from":"2026-11-27T00:00:00+01:00","until":"2026-11-30T23:59:59+01:00","freeFrom":50};
 export const CATALOG = {
+  "riviera-huntington-fauteuil": {
+    "name": "Huntington draaifauteuil Fabulous Flax",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 249
+      }
+    ],
+    "units": 1,
+    "stock": 1,
+    "pickupOnly": true
+  },
+  "riviera-room48-poef": {
+    "name": "Room 48 poef FabFlax 40x40",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 49
+      }
+    ],
+    "units": 1,
+    "stock": 1
+  },
+  "riviera-tavira-bijzettafel": {
+    "name": "Bijzettafel Tavira zand",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 59
+      },
+      {
+        "q": 2,
+        "p": 99
+      }
+    ],
+    "units": 1,
+    "stock": 2,
+    "pickupOnly": true
+  },
+  "by-boo-olit-bijzettafels": {
+    "name": "Olit bijzettafels, set van 2",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 59
+      }
+    ],
+    "units": 1,
+    "stock": 1
+  },
+  "riviera-qbic-poef": {
+    "name": "Qbic poef mohair Truffle",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 44.99
+      }
+    ],
+    "units": 1,
+    "stock": 8
+  },
+  "coco-maison-bodie-beeld": {
+    "name": "Bodie beeld terracotta 36 cm",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 39.99
+      }
+    ],
+    "units": 1,
+    "stock": 10
+  },
+  "coco-maison-todd-beeld": {
+    "name": "Todd beeld bollen 46 cm",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 29.99
+      }
+    ],
+    "units": 1,
+    "stock": 15
+  },
+  "klok-levy": {
+    "name": "Wandklok Levy",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 79.99
+      }
+    ],
+    "units": 1,
+    "stock": 1
+  },
+  "klok-derby": {
+    "name": "Wandklok Derby",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 79.99
+      }
+    ],
+    "units": 1,
+    "stock": 1
+  },
+  "fauteuil-kansas-offwhite": {
+    "name": "Fauteuil Kansas off-white",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 159
+      }
+    ],
+    "units": 1,
+    "stock": 1,
+    "sale": [
+      {
+        "q": 1,
+        "p": 129
+      }
+    ],
+    "pickupOnly": true
+  },
+  "groto-lounge-voetenbank": {
+    "name": "Loungefauteuil Grötö met voetenbank",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 149
+      }
+    ],
+    "units": 1,
+    "stock": 1,
+    "sale": [
+      {
+        "q": 1,
+        "p": 119
+      }
+    ],
+    "pickupOnly": true
+  },
+  "venture-night-stoelen": {
+    "name": "Eetkamerstoel Night off-white",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 39
+      },
+      {
+        "q": 2,
+        "p": 69
+      }
+    ],
+    "units": 1,
+    "stock": 2,
+    "sale": [
+      {
+        "q": 1,
+        "p": 35
+      },
+      {
+        "q": 2,
+        "p": 59
+      }
+    ],
+    "pickupOnly": true
+  },
+  "venture-mariette-stoelen": {
+    "name": "Eetkamerstoel Mariette whitewash",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 45
+      },
+      {
+        "q": 2,
+        "p": 69
+      }
+    ],
+    "units": 1,
+    "stock": 2,
+    "sale": [
+      {
+        "q": 1,
+        "p": 35
+      },
+      {
+        "q": 2,
+        "p": 59
+      }
+    ],
+    "pickupOnly": true
+  },
+  "kuipstoelen-grijs-velvet": {
+    "name": "Kuipstoelen grijs velvet",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 39
+      },
+      {
+        "q": 2,
+        "p": 69
+      }
+    ],
+    "units": 1,
+    "stock": 2,
+    "sale": [
+      {
+        "q": 1,
+        "p": 35
+      },
+      {
+        "q": 2,
+        "p": 59
+      }
+    ],
+    "pickupOnly": true
+  },
+  "strington-salontafel-120": {
+    "name": "Salontafel Strington 120 cm zwart",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 79
+      }
+    ],
+    "units": 1,
+    "stock": 1,
+    "pickupOnly": true
+  },
+  "tafelset-rupert": {
+    "name": "Salontafelset Rupert naturel",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 79
+      }
+    ],
+    "units": 1,
+    "stock": 1
+  },
+  "wandrek-metaal": {
+    "name": "Zwart wandrek met houten plank",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 59.99
+      },
+      {
+        "q": 2,
+        "p": 99
+      }
+    ],
+    "units": 0.34,
+    "stock": 3
+  },
   "gusta-plateau-groen": {
     "name": "Serveer- en decoplateau met handvat groen",
     "tiers": [
@@ -78,133 +335,6 @@ export const CATALOG = {
     "units": 0.25,
     "stock": 6
   },
-  "klok-levy": {
-    "name": "Wandklok Levy",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 79.99
-      }
-    ],
-    "units": 1,
-    "stock": 1
-  },
-  "klok-derby": {
-    "name": "Wandklok Derby",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 79.99
-      }
-    ],
-    "units": 1,
-    "stock": 1
-  },
-  "tafelset-rupert": {
-    "name": "Salontafelset Rupert naturel",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 79
-      }
-    ],
-    "units": 1,
-    "stock": 1
-  },
-  "by-boo-ming-vaas": {
-    "name": "Ming vaas zwart (large)",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 34.99
-      }
-    ],
-    "units": 1,
-    "stock": 0
-  },
-  "by-boo-olit-bijzettafels": {
-    "name": "Olit bijzettafels, set van 2",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 59
-      }
-    ],
-    "units": 1,
-    "stock": 1
-  },
-  "riviera-room48-poef": {
-    "name": "Room 48 poef FabFlax 40x40",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 49
-      }
-    ],
-    "units": 1,
-    "stock": 1
-  },
-  "riviera-tavira-bijzettafel": {
-    "name": "Bijzettafel Tavira zand",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 59
-      },
-      {
-        "q": 2,
-        "p": 99
-      }
-    ],
-    "units": 1,
-    "stock": 2,
-    "pickupOnly": true
-  },
-  "riviera-qbic-poef": {
-    "name": "Qbic poef mohair Truffle",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 44.99
-      }
-    ],
-    "units": 1,
-    "stock": 8
-  },
-  "riviera-huntington-fauteuil": {
-    "name": "Huntington draaifauteuil Fabulous Flax",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 249
-      }
-    ],
-    "units": 1,
-    "stock": 1,
-    "pickupOnly": true
-  },
-  "coco-maison-bodie-beeld": {
-    "name": "Bodie beeld terracotta 36 cm",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 39.99
-      }
-    ],
-    "units": 1,
-    "stock": 10
-  },
-  "coco-maison-todd-beeld": {
-    "name": "Todd beeld bollen 46 cm",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 29.99
-      }
-    ],
-    "units": 1,
-    "stock": 15
-  },
   "allibert-hortza-manden": {
     "name": "Hortza opbergmanden goud, set van 2",
     "tiers": [
@@ -215,177 +345,6 @@ export const CATALOG = {
     ],
     "units": 0.1667,
     "stock": 20
-  },
-  "philips-crane-bureaulamp": {
-    "name": "EyeCare Crane LED-bureaulamp zwart",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 39.99
-      },
-      {
-        "q": 2,
-        "p": 69.99
-      }
-    ],
-    "units": 0.5,
-    "stock": 0
-  },
-  "kuipstoelen-grijs-velvet": {
-    "name": "Kuipstoelen grijs velvet",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 39
-      },
-      {
-        "q": 2,
-        "p": 69
-      }
-    ],
-    "units": 1,
-    "stock": 2,
-    "sale": [
-      {
-        "q": 1,
-        "p": 35
-      },
-      {
-        "q": 2,
-        "p": 59
-      }
-    ],
-    "pickupOnly": true
-  },
-  "fauteuil-kansas-offwhite": {
-    "name": "Fauteuil Kansas off-white",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 159
-      }
-    ],
-    "units": 1,
-    "stock": 1,
-    "sale": [
-      {
-        "q": 1,
-        "p": 129
-      }
-    ],
-    "pickupOnly": true
-  },
-  "coco-maison-carel-bijzettafel": {
-    "name": "Bijzettafel Carel zwart",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 49
-      },
-      {
-        "q": 2,
-        "p": 79
-      }
-    ],
-    "units": 1,
-    "stock": 0
-  },
-  "groto-lounge-voetenbank": {
-    "name": "Loungefauteuil Grötö met voetenbank",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 149
-      }
-    ],
-    "units": 1,
-    "stock": 1,
-    "sale": [
-      {
-        "q": 1,
-        "p": 119
-      }
-    ],
-    "pickupOnly": true
-  },
-  "venture-night-stoelen": {
-    "name": "Eetkamerstoel Night off-white",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 39
-      },
-      {
-        "q": 2,
-        "p": 69
-      }
-    ],
-    "units": 1,
-    "stock": 2,
-    "sale": [
-      {
-        "q": 1,
-        "p": 35
-      },
-      {
-        "q": 2,
-        "p": 59
-      }
-    ],
-    "pickupOnly": true
-  },
-  "venture-mariette-stoelen": {
-    "name": "Eetkamerstoel Mariette whitewash",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 45
-      },
-      {
-        "q": 2,
-        "p": 69
-      }
-    ],
-    "units": 1,
-    "stock": 2,
-    "sale": [
-      {
-        "q": 1,
-        "p": 35
-      },
-      {
-        "q": 2,
-        "p": 59
-      }
-    ],
-    "pickupOnly": true
-  },
-  "strington-salontafel-120": {
-    "name": "Salontafel Strington 120 cm zwart",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 79
-      }
-    ],
-    "units": 1,
-    "stock": 1,
-    "pickupOnly": true
-  },
-  "wandrek-metaal": {
-    "name": "Zwart wandrek met houten plank",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 59.99
-      },
-      {
-        "q": 2,
-        "p": 99
-      }
-    ],
-    "units": 0.34,
-    "stock": 3
   },
   "plaid-mohair-taupe": {
     "name": "Plaid mohair-look taupe",
@@ -469,5 +428,46 @@ export const CATALOG = {
     ],
     "units": 0.34,
     "stock": 5
+  },
+  "by-boo-ming-vaas": {
+    "name": "Ming vaas zwart (large)",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 34.99
+      }
+    ],
+    "units": 1,
+    "stock": 0
+  },
+  "philips-crane-bureaulamp": {
+    "name": "EyeCare Crane LED-bureaulamp zwart",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 39.99
+      },
+      {
+        "q": 2,
+        "p": 69.99
+      }
+    ],
+    "units": 0.5,
+    "stock": 0
+  },
+  "coco-maison-carel-bijzettafel": {
+    "name": "Bijzettafel Carel zwart",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 49
+      },
+      {
+        "q": 2,
+        "p": 79
+      }
+    ],
+    "units": 1,
+    "stock": 0
   }
 };

@@ -502,3 +502,19 @@ button:focus-visible, a:focus-visible, input:focus-visible, [tabindex]:focus-vis
   .header__inner { gap: 8px; }
   .usp-bar { gap: 10px; font-size: 11px; }
 }
+
+/* ---- Uitgelicht deze week ---- */
+.featured { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: center; background: var(--tan-2); border-radius: 22px; padding: 24px; margin-bottom: 36px; }
+.featured[hidden] { display: none; }
+.featured__tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; }
+.featured__head { padding: 8px 12px; }
+.featured__eyebrow { margin: 0 0 8px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--accent); }
+.featured__head h2 { margin: 0 0 10px; font-family: var(--serif); font-size: 34px; font-weight: 500; line-height: 1.1; }
+.featured__text { margin: 0; font-size: 16px; line-height: 1.55; color: #5A4A3D; }
+@media (max-width: 900px) {
+  .featured { grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 18px 14px 20px; }
+  .featured__head { padding: 0 4px; order: -1; }
+  .featured__head h2 { font-size: 26px; margin-bottom: 6px; }
+  .featured__text { font-size: 14px; }
+  .featured__tiles { gap: 12px; }
+}
