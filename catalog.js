@@ -53,44 +53,6 @@ export const CATALOG = {
     "units": 1,
     "stock": 1
   },
-  "coco-maison-carel-bijzettafel": {
-    "name": "Bijzettafel Carel brons",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 69
-      },
-      {
-        "q": 2,
-        "p": 99
-      }
-    ],
-    "units": 1,
-    "stock": 2
-  },
-  "coco-maison-magnolia-tafellamp": {
-    "name": "Magnolia tafellamp zwart 49 cm",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 59.99
-      }
-    ],
-    "units": 1,
-    "stock": 1
-  },
-  "coco-maison-coins-potten": {
-    "name": "Coins set van 3 potten, mat zwart",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 149
-      }
-    ],
-    "units": 1,
-    "stock": 2,
-    "pickupOnly": true
-  },
   "riviera-qbic-poef": {
     "name": "Qbic poef mohair Truffle",
     "tiers": [
@@ -491,6 +453,21 @@ export const CATALOG = {
       }
     ],
     "units": 0.5,
+    "stock": 0
+  },
+  "coco-maison-carel-bijzettafel": {
+    "name": "Bijzettafel Carel zwart",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 49
+      },
+      {
+        "q": 2,
+        "p": 79
+      }
+    ],
+    "units": 1,
     "stock": 0
   }
 };
