@@ -40,7 +40,7 @@
   var SHIP_UNITS = {
     "bowie-groen": 0.2, "bowie-beige": 0.2, "bowie-taupe": 0.2, "cush-roze": 0.25,
     "klok-levy": 1, "klok-derby": 1, "tafelset-rupert": 1,
-    "by-boo-ming-vaas": 1, "by-boo-olit-bijzettafels": 1, "riviera-room48-poef": 1, "riviera-qbic-poef": 1, "riviera-huntington-fauteuil": 1, "coco-maison-bodie-beeld": 1, "coco-maison-todd-beeld": 1,
+    "by-boo-ming-vaas": 1, "by-boo-olit-bijzettafels": 1, "riviera-room48-poef": 1, "riviera-qbic-poef": 1, "riviera-huntington-fauteuil": 1, "coco-maison-bodie-beeld": 1, "coco-maison-todd-beeld": 1, "coco-maison-coins-potten": 1, "coco-maison-magnolia-tafellamp": 1,
     "allibert-hortza-manden": 0.1667, "philips-crane-bureaulamp": 0.5,
     "simplehuman-pedaalemmer": 0.34, "wandrek-metaal": 0.34, "kuipstoelen-grijs-velvet": 1, "fauteuil-kansas-offwhite": 1, "coco-maison-carel-bijzettafel": 1, "groto-lounge-voetenbank": 1, "strington-salontafel-120": 1, "venture-night-stoelen": 1, "venture-mariette-stoelen": 1, "riviera-tavira-bijzettafel": 1, "gusta-plateau-groen": 0.5,
     "plaid-mohair-taupe": 0.25, "plaid-mohair-creme": 0.25, "plaid-mohair-oudroze": 0.25,
@@ -100,6 +100,33 @@
       images: ["images/by-boo-olit-tafels-1.jpg", "images/by-boo-olit-tafels-2.jpg", "images/by-boo-olit-tafels-3.jpg", "images/by-boo-olit-tafels-4.jpg", "images/by-boo-olit-tafels-5.jpg", "images/by-boo-olit-tafels-6.jpg"],
       desc: "Een minimalistische set van twee hoge bijzettafels uit de Olit-serie, ook mooi als plantenstandaard of decoratiezuil. Door het hoogteverschil schuif je ze deels onder elkaar of zet je ze los van elkaar. Showroommodel in nieuwstaat.",
       specs: [["Merk", "By-Boo / FurniLux, Olit Small"], ["Tafelblad", "30 x 30 cm"], ["Hoogte", "ca. 73 en 77 cm"], ["Frame", "Gecoat zwart staal"], ["Blad", "Donker glas (rookglas/groen)"], ["Staat", "Showroommodel, in nieuwstaat"]]
+    },
+    {
+      id: "coco-maison-carel-bijzettafel", cat: "wonen", brand: "Coco Maison",
+      name: "Bijzettafel Carel brons", spec: "Ca. Ø 40-45 x 55 cm · metaal in bronskleur",
+      tiers: [{ q: 1, p: 69 }, { q: 2, p: 99 }],
+      stock: 2, unit: "stuk", note: "2 voor € 99", worth: 149, worthPrefix: "Nieuwprijs",
+      images: ["images/coco-maison-carel-brons-1.jpg", "images/coco-maison-carel-brons-2.jpg", "images/coco-maison-carel-brons-3.jpg", "images/coco-maison-carel-brons-4.jpg", "images/coco-maison-carel-brons-5.jpg"],
+      desc: "Ronde bijzettafel Carel van Coco Maison, helemaal van metaal in een warme brons-/koperkleur. Het blad heeft een stoere reliëfstructuur (mesh-look) en het frame staat op drie slanke, hoekige poten met stelvoetjes. Compact en stevig met 55 cm hoogte, handig naast de bank of de fauteuil voor een drankje, de afstandsbediening of een plant. Heb je er twee, dan zet je ze mooi naast elkaar: 2 voor € 99. De vaas en de bloemen op het tweede beeld zijn niet inbegrepen. De laatste twee foto's zijn van de tafel zelf: het blad met de linnenstructuur en het label met viltenhoesje.",
+      specs: [["Merk", "Coco Maison, Carel (48485-KOP)"], ["Kleur", "Brons / koper"], ["Materiaal", "Metaal (blad en frame)"], ["Blad", "Rond, met reliëfstructuur"], ["Onderstel", "Drie poten met stelvoetjes"], ["Afmeting", "Ca. Ø 40-45 x 55 cm"], ["Gewicht", "Ca. 4,5 kg"]]
+    },
+    {
+      id: "coco-maison-magnolia-tafellamp", cat: "wonen", brand: "Coco Maison",
+      name: "Magnolia tafellamp zwart 49 cm", spec: "49 cm hoog · zwart metaal · bladkap van gaas met glazen bol",
+      tiers: [{ q: 1, p: 59.99 }],
+      stock: 1, unit: "stuk", note: "Laatste stuk", worth: 120, worthPrefix: "Adviesprijs",
+      images: ["images/coco-maison-magnolia-1.jpg", "images/coco-maison-magnolia-2.jpg", "images/coco-maison-magnolia-3.jpg", "images/coco-maison-magnolia-4.jpg"],
+      desc: "Tafellamp Magnolia van Coco Maison: een zwarte stang op een ronde voet met een witte glazen bol, omringd door bladvormige kappen van zwart gaas met een gouden rand. Het licht schijnt warm door het gaas en tekent een mooi patroon op de muur. Mooi op een dressoir, bijzettafel of nachtkastje, in de woon- of slaapkamer. Nieuw, in de originele doos. Het lampje (G9, max. 10 watt) is niet inbegrepen. De lamp bevat glas en is breekbaar: we verpakken hem extra stevig. Liever zeker van je zaak? Ophalen in Heel (Limburg) kan altijd.",
+      specs: [["Merk", "Coco Maison, Magnolia (47549-ZWA)"], ["Kleur", "Zwart met goudkleurige rand"], ["Materiaal", "Metaal en glas"], ["Afmeting", "Ca. 39 x 39 x 49 cm (b x d x h)"], ["Fitting", "G9, max. 10 watt (lampje niet inbegrepen)"], ["Snoer", "180 cm met schakelaar in het snoer"], ["Voltage", "220-240 V, alleen voor binnen"], ["Staat", "Nieuw, in originele doos"], ["Let op", "Breekbaar, wordt extra stevig verpakt"]]
+    },
+    {
+      id: "coco-maison-coins-potten", cat: "wonen", brand: "Coco Maison", pickupOnly: true,
+      name: "Coins set van 3 potten, mat zwart", spec: "Set van 3 · 30, 40 en 50 cm hoog · gehamerd metaal",
+      tiers: [{ q: 1, p: 149 }],
+      stock: 2, unit: "set", note: "Set van 3 potten", worth: 399, worthPrefix: "Winkelprijs",
+      images: ["images/coco-maison-coins-1.jpg", "images/coco-maison-coins-2.jpg", "images/coco-maison-coins-3.jpg", "images/coco-maison-coins-4.jpg", "images/coco-maison-coins-5.jpg", "images/coco-maison-coins-6.jpg", "images/coco-maison-coins-7.jpg", "images/coco-maison-coins-8.jpg"],
+      desc: "Een stijlvol trio: de Coins set van Coco Maison bestaat uit drie ronde potten in drie hoogtes (30, 40 en 50 cm). Ze zijn van metaal in een matzwarte afwerking met een fijn gehamerd noppenpatroon. Zet ze als set bij elkaar of verspreid door de kamer, voor kamerplanten, grassen of takken. Volgens de fabrikant geschikt voor binnen en beschut buiten. Een echte Coco Maison set: de dozen dragen de etiketten van Habufa Meubelen B.V. in Hapert, het bedrijf achter Coco Maison, en de potten hebben het Coins-label. Nieuw, in de originele dozen (de drie potten zitten apart verpakt). Je koopt de set van 3 potten. De eerste drie foto's zijn productfoto's (de planten zijn ter illustratie). Foto 4 en 5 zijn van de grootste pot (50 cm) zelf; op foto 5 staat hij naast een poef van 45 cm hoog en een plant, die niet inbegrepen zijn. De laatste drie foto's tonen de set in de verpakking met noppenfolie en de doosetiketten. Deze set is groot en zwaar (ca. 10,8 kg): we versturen hem niet, je haalt hem zelf op in Heel (Limburg).",
+      specs: [["Merk", "Coco Maison, Coins (48407-ZWA)"], ["Herkomst", "Habufa Meubelen B.V. (Coco Maison), Hapert"], ["Kleur", "Mat zwart"], ["Materiaal", "100% metaal, gehamerd"], ["Hoogtes", "30, 40 en 50 cm (M, L en XL)"], ["Aantal", "3 potten in 1 set"], ["Gebruik", "Binnen en beschut buiten"], ["Gewicht", "Ca. 10,8 kg (hele set)"], ["Staat", "Nieuw, in originele dozen met etiketten"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
     },
     {
       id: "riviera-qbic-poef", cat: "wonen", brand: "Rivièra Maison",
@@ -357,15 +384,6 @@
       images: ["images/philips-crane-bureaulamp-1.jpg", "images/philips-crane-bureaulamp-2.jpg", "images/philips-crane-bureaulamp-3.jpg", "images/philips-crane-bureaulamp-4.jpg", "images/philips-crane-bureaulamp-5.jpg"],
       desc: "Bureaulamp met Honeycomb-lens die het licht gelijkmatig verdeelt en schittering voorkomt, speciaal tegen vermoeide ogen. Met schuifdimmer (touch-bediening op de voet) en een ingebouwde USB-poort om je telefoon of tablet op te laden. Gloednieuw in de originele doos.",
       specs: [["Merk", "Philips, EyeCare Crane"], ["Type", "71665/30/16"], ["Kleur", "Zwart"], ["Staat", "Nieuw, in originele doos"]]
-    },
-    {
-      id: "coco-maison-carel-bijzettafel", cat: "wonen", brand: "Coco Maison",
-      name: "Bijzettafel Carel zwart", spec: "Ca. Ø 40 x 55 cm · zwart blad, zwart metalen onderstel",
-      tiers: [{ q: 1, p: 49 }, { q: 2, p: 79 }],
-      stock: 0, unit: "stuk", note: "2 voor € 79", worth: 149, worthPrefix: "Nieuwprijs ca.",
-      images: ["images/coco-maison-carel-1.jpg", "images/coco-maison-carel-2.jpg"],
-      desc: "Ronde bijzettafel Carel van Coco Maison met een zwart blad en een zwart metalen onderstel op drie hoekige poten. Compact en stevig, handig naast de bank of de fauteuil voor een drankje, de afstandsbediening of een plant. Nieuw, in de originele doos.",
-      specs: [["Merk", "Coco Maison, Carel (48485KOP)"], ["Blad", "Zwart"], ["Onderstel", "Zwart metaal, drie poten"], ["Afmeting", "Ca. Ø 40 x 55 cm"], ["Staat", "Nieuw, in originele doos"]]
     }
   ];
 
