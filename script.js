@@ -49,9 +49,9 @@
 
   var CATEGORIES = [
     { id: "alles", label: "Alles" },
-    { id: "kussens", label: "Kussens" },
     { id: "wonen", label: "Wonen" },
     { id: "wanddecoratie", label: "Wanddecoratie" },
+    { id: "kussens", label: "Kussens" },
     { id: "plaids", label: "Plaids" }
   ];
 
@@ -151,9 +151,9 @@
       name: "Magnolia tafellamp zwart 49 cm", spec: "49 cm hoog · zwart metaal · bladkap van gaas met glazen bol",
       tiers: [{ q: 1, p: 59.99 }],
       stock: 1, unit: "stuk", note: "Laatste stuk", worth: 120, worthPrefix: "Adviesprijs",
-      images: ["images/coco-maison-magnolia-1.jpg", "images/coco-maison-magnolia-2.jpg", "images/coco-maison-magnolia-3.jpg", "images/coco-maison-magnolia-4.jpg"],
-      desc: "Tafellamp Magnolia van Coco Maison: een zwarte stang op een ronde voet met een witte glazen bol, omringd door bladvormige kappen van zwart gaas met een gouden rand. Het licht schijnt warm door het gaas en tekent een mooi patroon op de muur. Mooi op een dressoir, bijzettafel of nachtkastje, in de woon- of slaapkamer. Nieuw, in de originele doos. Het lampje (G9, max. 10 watt) is niet inbegrepen. De lamp bevat glas en is breekbaar: we verpakken hem extra stevig. Liever zeker van je zaak? Ophalen in Heel (Limburg) kan altijd.",
-      specs: [["Merk", "Coco Maison, Magnolia (47549-ZWA)"], ["Kleur", "Zwart met goudkleurige rand"], ["Materiaal", "Metaal en glas"], ["Afmeting", "Ca. 39 x 39 x 49 cm (b x d x h)"], ["Fitting", "G9, max. 10 watt (lampje niet inbegrepen)"], ["Snoer", "180 cm met schakelaar in het snoer"], ["Voltage", "220-240 V, alleen voor binnen"], ["Staat", "Nieuw, in originele doos"], ["Let op", "Breekbaar, wordt extra stevig verpakt"]]
+      images: ["images/coco-maison-magnolia-5.jpg", "images/coco-maison-magnolia-1.jpg", "images/coco-maison-magnolia-2.jpg", "images/coco-maison-magnolia-3.jpg", "images/coco-maison-magnolia-4.jpg", "images/coco-maison-magnolia-6.jpg"],
+      desc: "Tafellamp Magnolia van Coco Maison: een zwarte stang op een ronde voet met een witte glazen bol, omringd door bladvormige kappen van zwart gaas met een gouden rand. Het licht schijnt warm door het gaas en tekent een mooi patroon op de muur. Mooi op een dressoir, bijzettafel of nachtkastje, in de woon- of slaapkamer. Nieuw, in de originele doos. Het lampje (G9, max. 10 watt) is niet inbegrepen. De grote amberkleurige gloeilamp op de foto's is niet bijgeleverd, en de laatste foto is een sfeerfoto ter illustratie: de decoratie eromheen hoort er niet bij. De lamp bevat glas en is breekbaar: we verpakken hem extra stevig. Liever zeker van je zaak? Ophalen in Heel (Limburg) kan altijd.",
+      specs: [["Merk", "Coco Maison, Magnolia (47549-ZWA)"], ["Kleur", "Zwart met goudkleurige rand"], ["Materiaal", "Metaal en glas"], ["Afmeting", "Ca. 39 x 39 x 49 cm (b x d x h)"], ["Fitting", "G9, max. 10 watt (lamp op de foto's niet inbegrepen)"], ["Snoer", "180 cm met schakelaar in het snoer"], ["Voltage", "220-240 V, alleen voor binnen"], ["Staat", "Nieuw, in originele doos"], ["Let op", "Breekbaar, wordt extra stevig verpakt"]]
     },
     {
       id: "coco-maison-essex-tafellamp", cat: "wonen", brand: "Coco Maison",
