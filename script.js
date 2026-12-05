@@ -40,7 +40,7 @@
   var SHIP_UNITS = {
     "bowie-groen": 0.2, "bowie-beige": 0.2, "bowie-taupe": 0.2, "cush-roze": 0.25,
     "klok-levy": 1, "klok-derby": 1, "tafelset-rupert": 1,
-    "by-boo-ming-vaas": 1, "by-boo-olit-bijzettafels": 1, "riviera-room48-poef": 1, "riviera-qbic-poef": 1, "riviera-huntington-fauteuil": 1, "coco-maison-bodie-beeld": 1, "coco-maison-todd-beeld": 1, "coco-maison-coins-potten": 1, "coco-maison-magnolia-tafellamp": 1,
+    "by-boo-ming-vaas": 1, "by-boo-olit-bijzettafels": 1, "riviera-room48-poef": 1, "riviera-qbic-poef": 1, "riviera-huntington-fauteuil": 1, "coco-maison-bodie-beeld": 1, "coco-maison-todd-beeld": 1, "coco-maison-essex-tafellamp": 1, "coco-maison-coins-potten": 1, "coco-maison-magnolia-tafellamp": 1,
     "allibert-hortza-manden": 0.1667, "philips-crane-bureaulamp": 0.5,
     "simplehuman-pedaalemmer": 0.34, "wandrek-metaal": 0.34, "kuipstoelen-grijs-velvet": 1, "fauteuil-kansas-offwhite": 1, "coco-maison-carel-bijzettafel": 1, "groto-lounge-voetenbank": 1, "strington-salontafel-120": 1, "venture-night-stoelen": 1, "venture-mariette-stoelen": 1, "riviera-tavira-bijzettafel": 1, "gusta-plateau-groen": 0.5,
     "plaid-mohair-taupe": 0.25, "plaid-mohair-creme": 0.25, "plaid-mohair-oudroze": 0.25,
@@ -75,69 +75,6 @@
       specs: [["Merk", "Rivièra Maison, Huntington (Loose Cover, Fabulous Flax)"], ["Kleur", "Natuurlijk beige (Fabulous Flax)"], ["Afmetingen", "73 breed x 75,5 diep x 78,5 hoog cm"], ["Zithoogte", "52,5 cm (zitting 52 x 52,5 cm)"], ["Armhoogte", "62 cm"], ["Materiaal", "Katoen, viscose en linnen; rubberhout en ijzer"], ["Draaibaar", "Ja"], ["Afneembare hoes", "Ja"], ["Gewicht", "Circa 25 kg"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
     },
     {
-      id: "riviera-room48-poef", cat: "wonen", brand: "Rivièra Maison",
-      name: "Room 48 poef FabFlax 40x40", spec: "40 x 40 cm · vlaslook met eikenhout",
-      tiers: [{ q: 1, p: 49 }],
-      stock: 1, unit: "stuk", note: "", worth: 249, worthPrefix: "Winkelwaarde ca.",
-      images: ["images/riviera-room48-poef-1.jpg", "images/riviera-room48-poef-2.jpg", "images/riviera-room48-poef-3.jpg"],
-      desc: "Chique vierkante poef (hocker) in een geblokte vlas/linnen-look. De onderkant heeft een stoer detail van geleefd, gerecycled eikenhout met industriële handgrepen. Fijn als extra zitplek, voetenbank of decoratief item in de woon- of slaapkamer. Nieuw en nog ongeopend in de originele fabrieksverpakking.",
-      specs: [["Merk", "Rivièra Maison, Room 48 Stool"], ["Afmeting", "40 x 40 cm"], ["Materiaal", "Vlas/linnen-look met gerecycled eikenhout"], ["Staat", "Nieuw, ongeopend in originele verpakking"]]
-    },
-    {
-      id: "riviera-tavira-bijzettafel", cat: "wonen", brand: "Rivièra Maison", pickupOnly: true,
-      name: "Bijzettafel Tavira zand", spec: "Keramiek · gevlochten reliëf · 45 cm hoog",
-      tiers: [{ q: 1, p: 59 }, { q: 2, p: 99 }],
-      stock: 2, unit: "stuk", note: "2 voor € 99", worth: 149, worthPrefix: "Nieuwprijs",
-      images: ["images/riviera-tavira-1.jpg", "images/riviera-tavira-2.jpg", "images/riviera-tavira-3.jpg", "images/riviera-tavira-4.jpg", "images/riviera-tavira-5.jpg"],
-      desc: "Bijzettafel Tavira van Rivièra Maison in de kleur zand. Het geglazuurde keramiek heeft een fraai gevlochten reliëf en een zachte, afgeronde bovenkant. Ook handig als krukje of plantentafel, binnen of op een beschutte plek. Nieuw, in de originele doos. De fauteuil op het tweede beeld is niet inbegrepen. Deze tafel versturen we niet (keramiek is zwaar en breekbaar): je haalt hem zelf op in Heel (Limburg).",
-      specs: [["Merk", "Rivièra Maison, Tavira End Table (574270)"], ["Kleur", "Zand (Sand)"], ["Materiaal", "Geglazuurd keramiek"], ["Hoogte", "45 cm"], ["Doorsnede", "Ca. 37 cm"], ["Staat", "Nieuw, in originele doos"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
-    },
-    {
-      id: "by-boo-olit-bijzettafels", cat: "wonen", brand: "By-Boo",
-      name: "Olit bijzettafels, set van 2", spec: "Set van 2 · zwart staal met glazen blad",
-      tiers: [{ q: 1, p: 59 }],
-      stock: 1, unit: "set", note: "Set van 2", worth: 139, worthPrefix: "Nieuwprijs",
-      images: ["images/by-boo-olit-tafels-1.jpg", "images/by-boo-olit-tafels-2.jpg", "images/by-boo-olit-tafels-3.jpg", "images/by-boo-olit-tafels-4.jpg", "images/by-boo-olit-tafels-5.jpg", "images/by-boo-olit-tafels-6.jpg"],
-      desc: "Een minimalistische set van twee hoge bijzettafels uit de Olit-serie, ook mooi als plantenstandaard of decoratiezuil. Door het hoogteverschil schuif je ze deels onder elkaar of zet je ze los van elkaar. Showroommodel in nieuwstaat.",
-      specs: [["Merk", "By-Boo / FurniLux, Olit Small"], ["Tafelblad", "30 x 30 cm"], ["Hoogte", "ca. 73 en 77 cm"], ["Frame", "Gecoat zwart staal"], ["Blad", "Donker glas (rookglas/groen)"], ["Staat", "Showroommodel, in nieuwstaat"]]
-    },
-    {
-      id: "coco-maison-carel-bijzettafel", cat: "wonen", brand: "Coco Maison",
-      name: "Bijzettafel Carel brons", spec: "Ca. Ø 40-45 x 55 cm · metaal in bronskleur",
-      tiers: [{ q: 1, p: 69 }, { q: 2, p: 99 }],
-      stock: 2, unit: "stuk", note: "2 voor € 99", worth: 149, worthPrefix: "Nieuwprijs",
-      images: ["images/coco-maison-carel-brons-1.jpg", "images/coco-maison-carel-brons-2.jpg", "images/coco-maison-carel-brons-3.jpg", "images/coco-maison-carel-brons-4.jpg", "images/coco-maison-carel-brons-5.jpg"],
-      desc: "Ronde bijzettafel Carel van Coco Maison, helemaal van metaal in een warme brons-/koperkleur. Het blad heeft een stoere reliëfstructuur (mesh-look) en het frame staat op drie slanke, hoekige poten met stelvoetjes. Compact en stevig met 55 cm hoogte, handig naast de bank of de fauteuil voor een drankje, de afstandsbediening of een plant. Heb je er twee, dan zet je ze mooi naast elkaar: 2 voor € 99. De vaas en de bloemen op het tweede beeld zijn niet inbegrepen. De laatste twee foto's zijn van de tafel zelf: het blad met de linnenstructuur en het label met viltenhoesje.",
-      specs: [["Merk", "Coco Maison, Carel (48485-KOP)"], ["Kleur", "Brons / koper"], ["Materiaal", "Metaal (blad en frame)"], ["Blad", "Rond, met reliëfstructuur"], ["Onderstel", "Drie poten met stelvoetjes"], ["Afmeting", "Ca. Ø 40-45 x 55 cm"], ["Gewicht", "Ca. 4,5 kg"]]
-    },
-    {
-      id: "coco-maison-magnolia-tafellamp", cat: "wonen", brand: "Coco Maison",
-      name: "Magnolia tafellamp zwart 49 cm", spec: "49 cm hoog · zwart metaal · bladkap van gaas met glazen bol",
-      tiers: [{ q: 1, p: 59.99 }],
-      stock: 1, unit: "stuk", note: "Laatste stuk", worth: 120, worthPrefix: "Adviesprijs",
-      images: ["images/coco-maison-magnolia-1.jpg", "images/coco-maison-magnolia-2.jpg", "images/coco-maison-magnolia-3.jpg", "images/coco-maison-magnolia-4.jpg"],
-      desc: "Tafellamp Magnolia van Coco Maison: een zwarte stang op een ronde voet met een witte glazen bol, omringd door bladvormige kappen van zwart gaas met een gouden rand. Het licht schijnt warm door het gaas en tekent een mooi patroon op de muur. Mooi op een dressoir, bijzettafel of nachtkastje, in de woon- of slaapkamer. Nieuw, in de originele doos. Het lampje (G9, max. 10 watt) is niet inbegrepen. De lamp bevat glas en is breekbaar: we verpakken hem extra stevig. Liever zeker van je zaak? Ophalen in Heel (Limburg) kan altijd.",
-      specs: [["Merk", "Coco Maison, Magnolia (47549-ZWA)"], ["Kleur", "Zwart met goudkleurige rand"], ["Materiaal", "Metaal en glas"], ["Afmeting", "Ca. 39 x 39 x 49 cm (b x d x h)"], ["Fitting", "G9, max. 10 watt (lampje niet inbegrepen)"], ["Snoer", "180 cm met schakelaar in het snoer"], ["Voltage", "220-240 V, alleen voor binnen"], ["Staat", "Nieuw, in originele doos"], ["Let op", "Breekbaar, wordt extra stevig verpakt"]]
-    },
-    {
-      id: "coco-maison-coins-potten", cat: "wonen", brand: "Coco Maison", pickupOnly: true,
-      name: "Coins set van 3 potten, mat zwart", spec: "Set van 3 · 30, 40 en 50 cm hoog · gehamerd metaal",
-      tiers: [{ q: 1, p: 149 }],
-      stock: 2, unit: "set", note: "Set van 3 potten", worth: 399, worthPrefix: "Winkelprijs",
-      images: ["images/coco-maison-coins-1.jpg", "images/coco-maison-coins-2.jpg", "images/coco-maison-coins-3.jpg", "images/coco-maison-coins-4.jpg", "images/coco-maison-coins-5.jpg", "images/coco-maison-coins-6.jpg", "images/coco-maison-coins-7.jpg", "images/coco-maison-coins-8.jpg"],
-      desc: "Een stijlvol trio: de Coins set van Coco Maison bestaat uit drie ronde potten in drie hoogtes (30, 40 en 50 cm). Ze zijn van metaal in een matzwarte afwerking met een fijn gehamerd noppenpatroon. Zet ze als set bij elkaar of verspreid door de kamer, voor kamerplanten, grassen of takken. Volgens de fabrikant geschikt voor binnen en beschut buiten. Een echte Coco Maison set: de dozen dragen de etiketten van Habufa Meubelen B.V. in Hapert, het bedrijf achter Coco Maison, en de potten hebben het Coins-label. Nieuw, in de originele dozen (de drie potten zitten apart verpakt). Je koopt de set van 3 potten. De eerste drie foto's zijn productfoto's (de planten zijn ter illustratie). Foto 4 en 5 zijn van de grootste pot (50 cm) zelf; op foto 5 staat hij naast een poef van 45 cm hoog en een plant, die niet inbegrepen zijn. De laatste drie foto's tonen de set in de verpakking met noppenfolie en de doosetiketten. Deze set is groot en zwaar (ca. 10,8 kg): we versturen hem niet, je haalt hem zelf op in Heel (Limburg).",
-      specs: [["Merk", "Coco Maison, Coins (48407-ZWA)"], ["Herkomst", "Habufa Meubelen B.V. (Coco Maison), Hapert"], ["Kleur", "Mat zwart"], ["Materiaal", "100% metaal, gehamerd"], ["Hoogtes", "30, 40 en 50 cm (M, L en XL)"], ["Aantal", "3 potten in 1 set"], ["Gebruik", "Binnen en beschut buiten"], ["Gewicht", "Ca. 10,8 kg (hele set)"], ["Staat", "Nieuw, in originele dozen met etiketten"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
-    },
-    {
-      id: "riviera-qbic-poef", cat: "wonen", brand: "Rivièra Maison",
-      name: "Qbic poef mohair Truffle", spec: "40 x 40 x 45 cm · mohair-look stof, truffle",
-      tiers: [{ q: 1, p: 44.99 }],
-      stock: 8, unit: "stuk", note: "Meer? Vraag korting", worth: 129, worthPrefix: "Winkelwaarde vanaf",
-      images: ["images/riviera-qbic-poef-1.jpg", "images/riviera-qbic-poef-2.jpg", "images/riviera-qbic-poef-3.jpg", "images/riviera-qbic-poef-4.jpg", "images/riviera-qbic-poef-5.jpg", "images/riviera-qbic-poef-6.jpg", "images/riviera-qbic-poef-7.jpg"],
-      desc: "Stijlvolle Qbic poef van Rivièra Maison in de warme kleur Truffle (taupe/bruin). De poef is bekleed met een zachte mohair-look stof in een strak gevlochten kubusdesign. Door het compacte formaat van 40 x 40 x 45 cm is hij ideaal als voetenbankje bij de bank of fauteuil, als extra zitplaats in de woonkamer of als sfeervol accent in de slaapkamer. Nieuw en ongebruikt, met label en in de originele doos. Het laatste beeld is een sfeerbeeld ter illustratie.",
-      specs: [["Merk", "Rivièra Maison, Qbic"], ["Kleur", "Truffle (taupe/bruin)"], ["Afmeting", "40 x 40 x 45 cm"], ["Materiaal", "Mohair-look stof"], ["Staat", "Nieuw, met label, in originele doos"]]
-    },
-    {
       id: "coco-maison-bodie-beeld", cat: "wonen", brand: "Coco Maison",
       name: "Bodie beeld terracotta 36 cm", spec: "36 cm hoog · terracotta · abstract beeld",
       tiers: [{ q: 1, p: 39.99 }],
@@ -154,6 +91,87 @@
       images: ["images/coco-maison-todd-1.jpg", "images/coco-maison-todd-2.jpg", "images/coco-maison-todd-3.jpg"],
       desc: "Sculptuur Todd van Coco Maison: een flink beeld van 46 cm hoog, ovaal en vol ronde bollen in een mat grijsblauwe kleur, op een zwarte getrapte sokkel. Door de variatie in bolgroottes oogt het van dichtbij en van veraf bijzonder. Een echte blikvanger op een zuil, dressoir of salontafel. Nieuw, met het label van Coco Maison (artikelnummer 47867ANT). De zuil op de foto's is niet inbegrepen. Het beeld is breekbaar: we verpakken het extra stevig. Liever zeker van je zaak? Ophalen in Heel (Limburg) kan altijd.",
       specs: [["Merk", "Coco Maison, Todd figurine (47867ANT)"], ["Kleur", "Grijsblauw, zwarte sokkel"], ["Hoogte", "46 cm"], ["Staat", "Nieuw, met label"], ["Let op", "Breekbaar, wordt extra stevig verpakt"]]
+    },
+    {
+      id: "coco-maison-coins-potten", cat: "wonen", brand: "Coco Maison", pickupOnly: true,
+      name: "Coins set van 3 potten, mat zwart", spec: "Set van 3 · 30, 40 en 50 cm hoog · gehamerd metaal",
+      tiers: [{ q: 1, p: 149 }],
+      stock: 2, unit: "set", note: "Set van 3 potten", worth: 399, worthPrefix: "Winkelprijs",
+      images: ["images/coco-maison-coins-1.jpg", "images/coco-maison-coins-2.jpg", "images/coco-maison-coins-3.jpg", "images/coco-maison-coins-4.jpg", "images/coco-maison-coins-5.jpg", "images/coco-maison-coins-6.jpg", "images/coco-maison-coins-7.jpg", "images/coco-maison-coins-8.jpg"],
+      desc: "Een stijlvol trio: de Coins set van Coco Maison bestaat uit drie ronde potten in drie hoogtes (30, 40 en 50 cm). Ze zijn van metaal in een matzwarte afwerking met een fijn gehamerd noppenpatroon. Zet ze als set bij elkaar of verspreid door de kamer, voor kamerplanten, grassen of takken. Volgens de fabrikant geschikt voor binnen en beschut buiten. Een echte Coco Maison set: de dozen dragen de etiketten van Habufa Meubelen B.V. in Hapert, het bedrijf achter Coco Maison, en de potten hebben het Coins-label. Nieuw, in de originele dozen (de drie potten zitten apart verpakt). Je koopt de set van 3 potten. De eerste drie foto's zijn productfoto's (de planten zijn ter illustratie). Foto 4 en 5 zijn van de grootste pot (50 cm) zelf; op foto 5 staat hij naast een poef van 45 cm hoog en een plant, die niet inbegrepen zijn. De laatste drie foto's tonen de set in de verpakking met noppenfolie en de doosetiketten. Deze set is groot en zwaar (ca. 10,8 kg): we versturen hem niet, je haalt hem zelf op in Heel (Limburg).",
+      specs: [["Merk", "Coco Maison, Coins (48407-ZWA)"], ["Herkomst", "Habufa Meubelen B.V. (Coco Maison), Hapert"], ["Kleur", "Mat zwart"], ["Materiaal", "100% metaal, gehamerd"], ["Hoogtes", "30, 40 en 50 cm (M, L en XL)"], ["Aantal", "3 potten in 1 set"], ["Gebruik", "Binnen en beschut buiten"], ["Gewicht", "Ca. 10,8 kg (hele set)"], ["Staat", "Nieuw, in originele dozen met etiketten"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
+    },
+    {
+      id: "riviera-room48-poef", cat: "wonen", brand: "Rivièra Maison",
+      name: "Room 48 poef FabFlax 40x40", spec: "40 x 40 cm · vlaslook met eikenhout",
+      tiers: [{ q: 1, p: 49 }],
+      stock: 1, unit: "stuk", note: "", worth: 249, worthPrefix: "Winkelwaarde ca.",
+      images: ["images/riviera-room48-poef-1.jpg", "images/riviera-room48-poef-2.jpg", "images/riviera-room48-poef-3.jpg"],
+      desc: "Chique vierkante poef (hocker) in een geblokte vlas/linnen-look. De onderkant heeft een stoer detail van geleefd, gerecycled eikenhout met industriële handgrepen. Fijn als extra zitplek, voetenbank of decoratief item in de woon- of slaapkamer. Nieuw en nog ongeopend in de originele fabrieksverpakking.",
+      specs: [["Merk", "Rivièra Maison, Room 48 Stool"], ["Afmeting", "40 x 40 cm"], ["Materiaal", "Vlas/linnen-look met gerecycled eikenhout"], ["Staat", "Nieuw, ongeopend in originele verpakking"]]
+    },
+    {
+      id: "riviera-qbic-poef", cat: "wonen", brand: "Rivièra Maison",
+      name: "Qbic poef mohair Truffle", spec: "40 x 40 x 45 cm · mohair-look stof, truffle",
+      tiers: [{ q: 1, p: 44.99 }],
+      stock: 8, unit: "stuk", note: "Meer? Vraag korting", worth: 129, worthPrefix: "Winkelwaarde vanaf",
+      images: ["images/riviera-qbic-poef-1.jpg", "images/riviera-qbic-poef-2.jpg", "images/riviera-qbic-poef-3.jpg", "images/riviera-qbic-poef-4.jpg", "images/riviera-qbic-poef-5.jpg", "images/riviera-qbic-poef-6.jpg", "images/riviera-qbic-poef-7.jpg"],
+      desc: "Stijlvolle Qbic poef van Rivièra Maison in de warme kleur Truffle (taupe/bruin). De poef is bekleed met een zachte mohair-look stof in een strak gevlochten kubusdesign. Door het compacte formaat van 40 x 40 x 45 cm is hij ideaal als voetenbankje bij de bank of fauteuil, als extra zitplaats in de woonkamer of als sfeervol accent in de slaapkamer. Nieuw en ongebruikt, met label en in de originele doos. Het laatste beeld is een sfeerbeeld ter illustratie.",
+      specs: [["Merk", "Rivièra Maison, Qbic"], ["Kleur", "Truffle (taupe/bruin)"], ["Afmeting", "40 x 40 x 45 cm"], ["Materiaal", "Mohair-look stof"], ["Staat", "Nieuw, met label, in originele doos"]]
+    },
+    {
+      id: "riviera-tavira-bijzettafel", cat: "wonen", brand: "Rivièra Maison", pickupOnly: true,
+      name: "Bijzettafel Tavira zand", spec: "Keramiek · gevlochten reliëf · 45 cm hoog",
+      tiers: [{ q: 1, p: 59 }, { q: 2, p: 99 }],
+      stock: 2, unit: "stuk", note: "2 voor € 99", worth: 149, worthPrefix: "Nieuwprijs",
+      images: ["images/riviera-tavira-1.jpg", "images/riviera-tavira-2.jpg", "images/riviera-tavira-3.jpg", "images/riviera-tavira-4.jpg", "images/riviera-tavira-5.jpg"],
+      desc: "Bijzettafel Tavira van Rivièra Maison in de kleur zand. Het geglazuurde keramiek heeft een fraai gevlochten reliëf en een zachte, afgeronde bovenkant. Ook handig als krukje of plantentafel, binnen of op een beschutte plek. Nieuw, in de originele doos. De fauteuil op het tweede beeld is niet inbegrepen. Deze tafel versturen we niet (keramiek is zwaar en breekbaar): je haalt hem zelf op in Heel (Limburg).",
+      specs: [["Merk", "Rivièra Maison, Tavira End Table (574270)"], ["Kleur", "Zand (Sand)"], ["Materiaal", "Geglazuurd keramiek"], ["Hoogte", "45 cm"], ["Doorsnede", "Ca. 37 cm"], ["Staat", "Nieuw, in originele doos"], ["Levering", "Alleen ophalen in Heel (Limburg)"]]
+    },
+    {
+      id: "coco-maison-carel-bijzettafel", cat: "wonen", brand: "Coco Maison",
+      name: "Bijzettafel Carel brons", spec: "Ca. Ø 40-45 x 55 cm · metaal in bronskleur",
+      tiers: [{ q: 1, p: 69 }, { q: 2, p: 99 }],
+      stock: 2, unit: "stuk", note: "2 voor € 99", worth: 149, worthPrefix: "Nieuwprijs",
+      images: ["images/coco-maison-carel-brons-1.jpg", "images/coco-maison-carel-brons-2.jpg", "images/coco-maison-carel-brons-3.jpg", "images/coco-maison-carel-brons-4.jpg", "images/coco-maison-carel-brons-5.jpg"],
+      desc: "Ronde bijzettafel Carel van Coco Maison, helemaal van metaal in een warme brons-/koperkleur. Het blad heeft een stoere reliëfstructuur (mesh-look) en het frame staat op drie slanke, hoekige poten met stelvoetjes. Compact en stevig met 55 cm hoogte, handig naast de bank of de fauteuil voor een drankje, de afstandsbediening of een plant. Heb je er twee, dan zet je ze mooi naast elkaar: 2 voor € 99. De vaas en de bloemen op het tweede beeld zijn niet inbegrepen. De laatste twee foto's zijn van de tafel zelf: het blad met de linnenstructuur en het label met viltenhoesje.",
+      specs: [["Merk", "Coco Maison, Carel (48485-KOP)"], ["Kleur", "Brons / koper"], ["Materiaal", "Metaal (blad en frame)"], ["Blad", "Rond, met reliëfstructuur"], ["Onderstel", "Drie poten met stelvoetjes"], ["Afmeting", "Ca. Ø 40-45 x 55 cm"], ["Gewicht", "Ca. 4,5 kg"]]
+    },
+    {
+      id: "by-boo-olit-bijzettafels", cat: "wonen", brand: "By-Boo",
+      name: "Olit bijzettafels, set van 2", spec: "Set van 2 · zwart staal met glazen blad",
+      tiers: [{ q: 1, p: 59 }],
+      stock: 1, unit: "set", note: "Set van 2", worth: 139, worthPrefix: "Nieuwprijs",
+      images: ["images/by-boo-olit-tafels-1.jpg", "images/by-boo-olit-tafels-2.jpg", "images/by-boo-olit-tafels-3.jpg", "images/by-boo-olit-tafels-4.jpg", "images/by-boo-olit-tafels-5.jpg", "images/by-boo-olit-tafels-6.jpg"],
+      desc: "Een minimalistische set van twee hoge bijzettafels uit de Olit-serie, ook mooi als plantenstandaard of decoratiezuil. Door het hoogteverschil schuif je ze deels onder elkaar of zet je ze los van elkaar. Showroommodel in nieuwstaat.",
+      specs: [["Merk", "By-Boo / FurniLux, Olit Small"], ["Tafelblad", "30 x 30 cm"], ["Hoogte", "ca. 73 en 77 cm"], ["Frame", "Gecoat zwart staal"], ["Blad", "Donker glas (rookglas/groen)"], ["Staat", "Showroommodel, in nieuwstaat"]]
+    },
+    {
+      id: "coco-maison-magnolia-tafellamp", cat: "wonen", brand: "Coco Maison",
+      name: "Magnolia tafellamp zwart 49 cm", spec: "49 cm hoog · zwart metaal · bladkap van gaas met glazen bol",
+      tiers: [{ q: 1, p: 59.99 }],
+      stock: 1, unit: "stuk", note: "Laatste stuk", worth: 120, worthPrefix: "Adviesprijs",
+      images: ["images/coco-maison-magnolia-1.jpg", "images/coco-maison-magnolia-2.jpg", "images/coco-maison-magnolia-3.jpg", "images/coco-maison-magnolia-4.jpg"],
+      desc: "Tafellamp Magnolia van Coco Maison: een zwarte stang op een ronde voet met een witte glazen bol, omringd door bladvormige kappen van zwart gaas met een gouden rand. Het licht schijnt warm door het gaas en tekent een mooi patroon op de muur. Mooi op een dressoir, bijzettafel of nachtkastje, in de woon- of slaapkamer. Nieuw, in de originele doos. Het lampje (G9, max. 10 watt) is niet inbegrepen. De lamp bevat glas en is breekbaar: we verpakken hem extra stevig. Liever zeker van je zaak? Ophalen in Heel (Limburg) kan altijd.",
+      specs: [["Merk", "Coco Maison, Magnolia (47549-ZWA)"], ["Kleur", "Zwart met goudkleurige rand"], ["Materiaal", "Metaal en glas"], ["Afmeting", "Ca. 39 x 39 x 49 cm (b x d x h)"], ["Fitting", "G9, max. 10 watt (lampje niet inbegrepen)"], ["Snoer", "180 cm met schakelaar in het snoer"], ["Voltage", "220-240 V, alleen voor binnen"], ["Staat", "Nieuw, in originele doos"], ["Let op", "Breekbaar, wordt extra stevig verpakt"]]
+    },
+    {
+      id: "coco-maison-essex-tafellamp", cat: "wonen", brand: "Coco Maison",
+      name: "Essex tafellamp antraciet glas", spec: "28 cm hoog · glazen bol met antraciet verloop · dimbaar",
+      tiers: [{ q: 1, p: 59 }],
+      stock: 2, unit: "stuk", note: "Nog 2 stuks", worth: 129, worthPrefix: "Adviesprijs",
+      images: ["images/coco-maison-essex-1.jpg", "images/coco-maison-essex-2.jpg", "images/coco-maison-essex-3.jpg", "images/coco-maison-essex-4.jpg", "images/coco-maison-essex-5.jpg"],
+      desc: "Tafellamp Essex van Coco Maison: een bolvormige glazen kap die van helder bovenin overloopt naar een diep antraciet onderaan, op een stevige zwarte metalen voet. Het licht schijnt warm door het rookglas en geeft een sfeervolle gloed op een bijzettafel, dressoir of nachtkastje. Met een dimmer in het stoffen snoer (180 cm) regel je zelf hoeveel licht je wilt. Nieuw, in de originele doos, met label. Het lampje (E27, max. 25 watt, LED aanbevolen) is niet inbegrepen. De lamp bevat glas: we verpakken hem extra stevig.",
+      specs: [["Merk", "Coco Maison, Essex (47693-ANT)"], ["Kleur", "Zwart / antraciet (rookglas)"], ["Materiaal", "Glas en metaal"], ["Afmeting", "Ca. 21 x 21 x 27 cm (b x d x h)"], ["Fitting", "E27, max. 25 watt (lampje niet inbegrepen)"], ["Snoer", "180 cm, stoffen snoer met dimmer"], ["Gewicht", "Ca. 2,2 kg"], ["Staat", "Nieuw, in originele doos"], ["Let op", "Breekbaar, wordt extra stevig verpakt"]]
+    },
+    {
+      id: "philips-crane-bureaulamp", cat: "wonen", brand: "Philips",
+      name: "EyeCare Crane LED-bureaulamp zwart", spec: "Dimbaar · met USB-poort",
+      tiers: [{ q: 1, p: 39.99 }, { q: 2, p: 69.99 }],
+      stock: 0, unit: "stuk", note: "", worth: 79, worthPrefix: "Nieuwprijs vanaf",
+      images: ["images/philips-crane-bureaulamp-1.jpg", "images/philips-crane-bureaulamp-2.jpg", "images/philips-crane-bureaulamp-3.jpg", "images/philips-crane-bureaulamp-4.jpg", "images/philips-crane-bureaulamp-5.jpg"],
+      desc: "Bureaulamp met Honeycomb-lens die het licht gelijkmatig verdeelt en schittering voorkomt, speciaal tegen vermoeide ogen. Met schuifdimmer (touch-bediening op de voet) en een ingebouwde USB-poort om je telefoon of tablet op te laden. Gloednieuw in de originele doos.",
+      specs: [["Merk", "Philips, EyeCare Crane"], ["Type", "71665/30/16"], ["Kleur", "Zwart"], ["Staat", "Nieuw, in originele doos"]]
     },
     {
       id: "klok-levy", cat: "wanddecoratie", brand: "Riverdale",
@@ -375,15 +393,6 @@
       images: ["images/by-boo-ming-vaas-1.jpg", "images/by-boo-ming-vaas-2.jpg", "images/by-boo-ming-vaas-3.jpg"],
       desc: "Robuuste zwarte vaas van By-Boo, model Ming in de grootste uitvoering. Het keramiek heeft een stoere, ruwe structuur: mooi met een grote bos droogbloemen of een paar siertakken, en van zichzelf al een statement in de kamer.",
       specs: [["Merk", "By-Boo, model Ming (Large)"], ["Hoogte", "40 cm"], ["Materiaal", "Keramiek met ruwe, steenachtige afwerking"], ["Staat", "Zo goed als nieuw, geen beschadigingen"]]
-    },
-    {
-      id: "philips-crane-bureaulamp", cat: "wonen", brand: "Philips",
-      name: "EyeCare Crane LED-bureaulamp zwart", spec: "Dimbaar · met USB-poort",
-      tiers: [{ q: 1, p: 39.99 }, { q: 2, p: 69.99 }],
-      stock: 0, unit: "stuk", note: "", worth: 79, worthPrefix: "Nieuwprijs vanaf",
-      images: ["images/philips-crane-bureaulamp-1.jpg", "images/philips-crane-bureaulamp-2.jpg", "images/philips-crane-bureaulamp-3.jpg", "images/philips-crane-bureaulamp-4.jpg", "images/philips-crane-bureaulamp-5.jpg"],
-      desc: "Bureaulamp met Honeycomb-lens die het licht gelijkmatig verdeelt en schittering voorkomt, speciaal tegen vermoeide ogen. Met schuifdimmer (touch-bediening op de voet) en een ingebouwde USB-poort om je telefoon of tablet op te laden. Gloednieuw in de originele doos.",
-      specs: [["Merk", "Philips, EyeCare Crane"], ["Type", "71665/30/16"], ["Kleur", "Zwart"], ["Staat", "Nieuw, in originele doos"]]
     }
   ];
 

@@ -15,93 +15,6 @@ export const CATALOG = {
     "stock": 1,
     "pickupOnly": true
   },
-  "riviera-room48-poef": {
-    "name": "Room 48 poef FabFlax 40x40",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 49
-      }
-    ],
-    "units": 1,
-    "stock": 1
-  },
-  "riviera-tavira-bijzettafel": {
-    "name": "Bijzettafel Tavira zand",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 59
-      },
-      {
-        "q": 2,
-        "p": 99
-      }
-    ],
-    "units": 1,
-    "stock": 2,
-    "pickupOnly": true
-  },
-  "by-boo-olit-bijzettafels": {
-    "name": "Olit bijzettafels, set van 2",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 59
-      }
-    ],
-    "units": 1,
-    "stock": 1
-  },
-  "coco-maison-carel-bijzettafel": {
-    "name": "Bijzettafel Carel brons",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 69
-      },
-      {
-        "q": 2,
-        "p": 99
-      }
-    ],
-    "units": 1,
-    "stock": 2
-  },
-  "coco-maison-magnolia-tafellamp": {
-    "name": "Magnolia tafellamp zwart 49 cm",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 59.99
-      }
-    ],
-    "units": 1,
-    "stock": 1
-  },
-  "coco-maison-coins-potten": {
-    "name": "Coins set van 3 potten, mat zwart",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 149
-      }
-    ],
-    "units": 1,
-    "stock": 2,
-    "pickupOnly": true
-  },
-  "riviera-qbic-poef": {
-    "name": "Qbic poef mohair Truffle",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 44.99
-      }
-    ],
-    "units": 1,
-    "stock": 8
-  },
   "coco-maison-bodie-beeld": {
     "name": "Bodie beeld terracotta 36 cm",
     "tiers": [
@@ -123,6 +36,119 @@ export const CATALOG = {
     ],
     "units": 1,
     "stock": 15
+  },
+  "coco-maison-coins-potten": {
+    "name": "Coins set van 3 potten, mat zwart",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 149
+      }
+    ],
+    "units": 1,
+    "stock": 2,
+    "pickupOnly": true
+  },
+  "riviera-room48-poef": {
+    "name": "Room 48 poef FabFlax 40x40",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 49
+      }
+    ],
+    "units": 1,
+    "stock": 1
+  },
+  "riviera-qbic-poef": {
+    "name": "Qbic poef mohair Truffle",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 44.99
+      }
+    ],
+    "units": 1,
+    "stock": 8
+  },
+  "riviera-tavira-bijzettafel": {
+    "name": "Bijzettafel Tavira zand",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 59
+      },
+      {
+        "q": 2,
+        "p": 99
+      }
+    ],
+    "units": 1,
+    "stock": 2,
+    "pickupOnly": true
+  },
+  "coco-maison-carel-bijzettafel": {
+    "name": "Bijzettafel Carel brons",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 69
+      },
+      {
+        "q": 2,
+        "p": 99
+      }
+    ],
+    "units": 1,
+    "stock": 2
+  },
+  "by-boo-olit-bijzettafels": {
+    "name": "Olit bijzettafels, set van 2",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 59
+      }
+    ],
+    "units": 1,
+    "stock": 1
+  },
+  "coco-maison-magnolia-tafellamp": {
+    "name": "Magnolia tafellamp zwart 49 cm",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 59.99
+      }
+    ],
+    "units": 1,
+    "stock": 1
+  },
+  "coco-maison-essex-tafellamp": {
+    "name": "Essex tafellamp antraciet glas",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 59
+      }
+    ],
+    "units": 1,
+    "stock": 2
+  },
+  "philips-crane-bureaulamp": {
+    "name": "EyeCare Crane LED-bureaulamp zwart",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 39.99
+      },
+      {
+        "q": 2,
+        "p": 69.99
+      }
+    ],
+    "units": 0.5,
+    "stock": 0
   },
   "klok-levy": {
     "name": "Wandklok Levy",
@@ -476,21 +502,6 @@ export const CATALOG = {
       }
     ],
     "units": 1,
-    "stock": 0
-  },
-  "philips-crane-bureaulamp": {
-    "name": "EyeCare Crane LED-bureaulamp zwart",
-    "tiers": [
-      {
-        "q": 1,
-        "p": 39.99
-      },
-      {
-        "q": 2,
-        "p": 69.99
-      }
-    ],
-    "units": 0.5,
     "stock": 0
   }
 };
