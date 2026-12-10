@@ -40,7 +40,7 @@
   var SHIP_UNITS = {
     "bowie-groen": 0.2, "bowie-beige": 0.2, "bowie-taupe": 0.2, "cush-roze": 0.25,
     "klok-levy": 1, "klok-derby": 1, "tafelset-rupert": 1,
-    "by-boo-ming-vaas": 1, "by-boo-olit-bijzettafels": 1, "riviera-room48-poef": 1, "riviera-qbic-poef": 1, "riviera-huntington-fauteuil": 1, "coco-maison-bodie-beeld": 1, "coco-maison-todd-beeld": 1, "coco-maison-essex-tafellamp": 1, "coco-maison-coins-potten": 1, "coco-maison-magnolia-tafellamp": 1,
+    "by-boo-ming-vaas": 1, "by-boo-olit-bijzettafels": 1, "riviera-room48-poef": 1, "riviera-qbic-poef": 1, "riviera-huntington-fauteuil": 1, "coco-maison-bodie-beeld": 1, "coco-maison-todd-beeld": 1, "coco-maison-essex-tafellamp": 1, "coco-maison-coins-potten": 1, "napoleon-houtblokken-set": 1, "coco-maison-magnolia-tafellamp": 1,
     "allibert-hortza-manden": 0.1667, "philips-crane-bureaulamp": 0.5,
     "simplehuman-pedaalemmer": 0.34, "wandrek-metaal": 0.34, "kuipstoelen-grijs-velvet": 1, "fauteuil-kansas-offwhite": 1, "coco-maison-carel-bijzettafel": 1, "groto-lounge-voetenbank": 1, "strington-salontafel-120": 1, "venture-night-stoelen": 1, "venture-mariette-stoelen": 1, "riviera-tavira-bijzettafel": 1, "gusta-plateau-groen": 0.5,
     "plaid-mohair-taupe": 0.25, "plaid-mohair-creme": 0.25, "plaid-mohair-oudroze": 0.25,
@@ -172,6 +172,15 @@
       images: ["images/philips-crane-bureaulamp-1.jpg", "images/philips-crane-bureaulamp-2.jpg", "images/philips-crane-bureaulamp-3.jpg", "images/philips-crane-bureaulamp-4.jpg", "images/philips-crane-bureaulamp-5.jpg"],
       desc: "Bureaulamp met Honeycomb-lens die het licht gelijkmatig verdeelt en schittering voorkomt, speciaal tegen vermoeide ogen. Met schuifdimmer (touch-bediening op de voet) en een ingebouwde USB-poort om je telefoon of tablet op te laden. Gloednieuw in de originele doos.",
       specs: [["Merk", "Philips, EyeCare Crane"], ["Type", "71665/30/16"], ["Kleur", "Zwart"], ["Staat", "Nieuw, in originele doos"]]
+    },
+    {
+      id: "napoleon-houtblokken-set", cat: "wonen", brand: "Napoleon", pickupOnly: true,
+      name: "Napoleon houtblokken set met lavastenen (8-delig)", spec: "6 houtblokken + 2 zakken lavastenen · voor gasvuurtafel of brander",
+      tiers: [{ q: 1, p: 29.99 }],
+      stock: 20, unit: "set", note: "Nieuw in doos", 
+      images: ["images/napoleon-houtblokken-1.jpg", "images/napoleon-houtblokken-2.jpg", "images/napoleon-houtblokken-3.jpg"],
+      desc: "Geef je vuurtafel, gasbrander of haard de warme uitstraling van een echt houtvuur, zonder rook, vonken of gedoe. Dit is de originele Napoleon Patio Flame Log Set (type GPF40-LOGS), nieuw in de originele doos. Je krijgt zes natuurgetrouwe houtblokken van zwaar, vuurvast keramisch materiaal met een schors- en houtnerfstructuur, plus twee zakken lavastenen om de brander of bodem mooi mee af te dekken. De set is weer- en hittebestendig en daarmee geschikt voor binnen én buiten: als vulling voor een gasvuurtafel of gasbrander (gebruik hem altijd volgens de instructies van je toestel), maar ook als decoratie bij een sfeerhaard, rond een vuurkorf of vijver, in een rotstuin of op het terras. Ophalen in Heel (Limburg) kan gratis. Verzenden kan ook, in overleg: stuur ons een berichtje, dan spreken we de verzendkosten af. Meer sets nodig voor een terras of project? Vraag gerust naar de mogelijkheden.",
+      specs: [["Merk", "Napoleon, Patio Flame Log Set (GPF40-LOGS)"], ["EAN", "0629162131034"], ["Inhoud", "6 houtblokken en 2 zakken lavastenen"], ["Materiaal", "Vuurvast keramisch materiaal"], ["Gebruik", "Decoratie voor gasvuurtafel, gasbrander of haard, binnen en buiten"], ["Weerbestendig", "Weer- en hittebestendig"], ["Gewicht", "Minder dan 10 kg per doos"], ["Staat", "Nieuw, in originele doos"], ["Levering", "Ophalen in Heel (Limburg), of verzenden in overleg (kosten op maat)"]]
     },
     {
       id: "klok-levy", cat: "wanddecoratie", brand: "Riverdale",
@@ -649,12 +658,13 @@
   var FEATURED_START = [2026, 11, 30]; // maandag waarop duo 1 begint (jaar, maand, dag)
   var FEATURED_WEEKS = [
     ["riviera-huntington-fauteuil", "coco-maison-todd-beeld"],
-    ["riviera-room48-poef", "coco-maison-bodie-beeld"],
+    ["napoleon-houtblokken-set", "coco-maison-bodie-beeld"],
     ["fauteuil-kansas-offwhite", "riviera-qbic-poef"],
     ["groto-lounge-voetenbank", "bowie-groen"],
     ["riviera-tavira-bijzettafel", "allibert-hortza-manden"],
     ["by-boo-olit-bijzettafels", "plaid-mohair-taupe"],
-    ["klok-levy", "cush-roze"]
+    ["klok-levy", "cush-roze"],
+    ["riviera-room48-poef", "coco-maison-magnolia-tafellamp"]
   ];
 
   function featuredProducts() {
