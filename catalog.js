@@ -111,7 +111,7 @@ export const CATALOG = {
       }
     ],
     "units": 1,
-    "stock": 1
+    "stock": 0
   },
   "coco-maison-magnolia-tafellamp": {
     "name": "Magnolia tafellamp zwart 49 cm",
@@ -149,6 +149,18 @@ export const CATALOG = {
     ],
     "units": 0.5,
     "stock": 0
+  },
+  "napoleon-houtblokken-set": {
+    "name": "Napoleon houtblokken set met lavastenen (8-delig)",
+    "tiers": [
+      {
+        "q": 1,
+        "p": 29.99
+      }
+    ],
+    "units": 1,
+    "stock": 20,
+    "pickupOnly": true
   },
   "klok-levy": {
     "name": "Wandklok Levy",
