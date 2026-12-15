@@ -46,7 +46,7 @@ export const CATALOG = {
       }
     ],
     "units": 1,
-    "stock": 2,
+    "stock": 4,
     "pickupOnly": true
   },
   "riviera-room48-poef": {
@@ -100,7 +100,7 @@ export const CATALOG = {
       }
     ],
     "units": 1,
-    "stock": 2
+    "stock": 3
   },
   "by-boo-olit-bijzettafels": {
     "name": "Olit bijzettafels, set van 2",
